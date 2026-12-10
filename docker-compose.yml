@@ -1,0 +1,19 @@
+services:
+  bot:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DATA_DIR: /app/var
+      TEMP_DIR: /tmp/stitchbot
+    volumes:
+      - botdata:/app/var          # SQLite с настройками пользователей
+    tmpfs:
+      - /tmp/stitchbot:uid=1000,gid=1000   # временные картинки, не переживают перезапуск
+    stop_grace_period: 30s
+    # Для webhook-режима откройте порт:
+    # ports:
+    #   - "8080:8080"
+
+volumes:
+  botdata:

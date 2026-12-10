@@ -1,0 +1,33 @@
+[project]
+name = "stitchbot"
+version = "0.1.0"
+description = "Telegram bot that turns pictures into DMC cross-stitch patterns"
+requires-python = ">=3.11"
+dependencies = [
+    "aiogram>=3.13,<4",
+    "aiosqlite>=0.20",
+    "numpy>=1.26",
+    "pillow>=10.3",
+    "reportlab>=4.1",
+]
+
+[project.optional-dependencies]
+heic = ["pillow-heif>=0.16"]
+split = ["pypdf>=4"]
+dev = ["pytest>=8", "pytest-asyncio>=0.23", "ruff>=0.6", "scikit-image>=0.22"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = ["var"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003", "RUF005", "SIM105"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["B", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"

@@ -1,0 +1,7908 @@
+{
+ "format_version": 1,
+ "brand": "Gamma",
+ "product": "Гамма, мулине (хлопок 100%, моток 8 м)",
+ "source": {
+  "name": "freehandmade.com: DMC to Gamma Floss Conversion Chart (with Color Names), table Gamma -> DMC",
+  "url": "https://freehandmade.com/dmc-gamma-embroidery-floss-conversion-chart/",
+  "retrieved": "2026-12-01",
+  "notes": "Codes, Russian names and swatch colours as published on the page (screen colours, approximate, not measured on real skeins). dmc_analogs and their match quality are the page's own comparison of real thread samples. The source has no English names, so name_en shows the closest DMC number. Cross-checked against the DMC-Gamma table on mirponitke.ru."
+ },
+ "colors": [
+  {
+   "code": "0001",
+   "name_en": "≈ DMC 613",
+   "name_ru": "Кремовый",
+   "hex": "#F2EFE5",
+   "dmc_analogs": [
+    {
+     "dmc": "613",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0002",
+   "name_en": "Gamma 0002",
+   "name_ru": "Красного дерева оч.т.",
+   "hex": "#74401D",
+   "dmc_analogs": [
+    {
+     "dmc": "433",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0003",
+   "name_en": "≈ DMC 312",
+   "name_ru": "Синий оч.т.",
+   "hex": "#3C5780",
+   "dmc_analogs": [
+    {
+     "dmc": "312",
+     "match": "similar",
+     "in_palette": true
+    },
+    {
+     "dmc": "824",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "825",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0004",
+   "name_en": "≈ DMC 318",
+   "name_ru": "Стальной, св.",
+   "hex": "#B7BBC7",
+   "dmc_analogs": [
+    {
+     "dmc": "318",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0005",
+   "name_en": "≈ DMC 334",
+   "name_ru": "Фарфоровый, ср.",
+   "hex": "#6E8DB5",
+   "dmc_analogs": [
+    {
+     "dmc": "334",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0006",
+   "name_en": "Gamma 0006",
+   "name_ru": "Жемчужно-серый",
+   "hex": "#D3D4DB",
+   "dmc_analogs": []
+  },
+  {
+   "code": "0007",
+   "name_en": "≈ DMC 435",
+   "name_ru": "Коричневый, оч.св.",
+   "hex": "#C4863A",
+   "dmc_analogs": [
+    {
+     "dmc": "435",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0008",
+   "name_en": "≈ DMC 471",
+   "name_ru": "Авокадо, оч.св.",
+   "hex": "#929937",
+   "dmc_analogs": [
+    {
+     "dmc": "471",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0009",
+   "name_en": "≈ DMC 613",
+   "name_ru": "Мокко, оч.св.",
+   "hex": "#D7D0C2",
+   "dmc_analogs": [
+    {
+     "dmc": "613",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0010",
+   "name_en": "Gamma 0010",
+   "name_ru": "Оливково-зеленый, ср.",
+   "hex": "#A6A036",
+   "dmc_analogs": [
+    {
+     "dmc": "471",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "733",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0011",
+   "name_en": "≈ DMC 606",
+   "name_ru": "Красно-оранжевый, яркий",
+   "hex": "#EA592C",
+   "dmc_analogs": [
+    {
+     "dmc": "606",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0012",
+   "name_en": "≈ DMC 666",
+   "name_ru": "Рождественский красный, яркий",
+   "hex": "#E83124",
+   "dmc_analogs": [
+    {
+     "dmc": "666",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0013",
+   "name_en": "≈ DMC 909",
+   "name_ru": "Изумрудный, ср.",
+   "hex": "#00793B",
+   "dmc_analogs": [
+    {
+     "dmc": "909",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0014",
+   "name_en": "≈ DMC 910",
+   "name_ru": "Рождественский зеленый, яркий",
+   "hex": "#2E9148",
+   "dmc_analogs": [
+    {
+     "dmc": "910",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0015",
+   "name_en": "Gamma 0015",
+   "name_ru": "Изумрудный, яркий",
+   "hex": "#40A756",
+   "dmc_analogs": [
+    {
+     "dmc": "911",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0016",
+   "name_en": "Gamma 0016",
+   "name_ru": "Топаз, оч.св.",
+   "hex": "#FEEE89",
+   "dmc_analogs": []
+  },
+  {
+   "code": "0017",
+   "name_en": "≈ DMC 734",
+   "name_ru": "Оливково-зеленый, св.",
+   "hex": "#D1C66D",
+   "dmc_analogs": [
+    {
+     "dmc": "734",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0018",
+   "name_en": "Gamma 0018",
+   "name_ru": "Желто-коричневый, оч. св.",
+   "hex": "#E0D0B0",
+   "dmc_analogs": [
+    {
+     "dmc": "3782",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0019",
+   "name_en": "Gamma 0019",
+   "name_ru": "Мандариновый, св.",
+   "hex": "#FFC33A",
+   "dmc_analogs": [
+    {
+     "dmc": "742",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0020",
+   "name_en": "≈ DMC 744",
+   "name_ru": "Желтый, бледный",
+   "hex": "#FFE276",
+   "dmc_analogs": [
+    {
+     "dmc": "744",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0021",
+   "name_en": "Gamma 0021",
+   "name_ru": "Желтый, бледный св.",
+   "hex": "#FFEDA9",
+   "dmc_analogs": []
+  },
+  {
+   "code": "0022",
+   "name_en": "≈ DMC 434",
+   "name_ru": "Коричневый, св.",
+   "hex": "#B78237",
+   "dmc_analogs": [
+    {
+     "dmc": "434",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0023",
+   "name_en": "Gamma 0023",
+   "name_ru": "Васильковый, св.",
+   "hex": "#8EA7C0",
+   "dmc_analogs": [
+    {
+     "dmc": "931",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "932",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0024",
+   "name_en": "≈ DMC 349",
+   "name_ru": "Кораллово-красный, оч.т.",
+   "hex": "#BD2E2E",
+   "dmc_analogs": [
+    {
+     "dmc": "349",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0025",
+   "name_en": "≈ DMC 3774",
+   "name_ru": "Нежно розовый, св.",
+   "hex": "#FBE2DF",
+   "dmc_analogs": [
+    {
+     "dmc": "3774",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0026",
+   "name_en": "≈ DMC 823",
+   "name_ru": "Синий, оч.т.",
+   "hex": "#0C1225",
+   "dmc_analogs": [
+    {
+     "dmc": "823",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0027",
+   "name_en": "Gamma 0027",
+   "name_ru": "Фарфоровый, оч.св.",
+   "hex": "#C1D3DF",
+   "dmc_analogs": [
+    {
+     "dmc": "3841",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0028",
+   "name_en": "≈ DMC 902",
+   "name_ru": "Гранатовый оч.т.",
+   "hex": "#702623",
+   "dmc_analogs": [
+    {
+     "dmc": "902",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0029",
+   "name_en": "Gamma 0029",
+   "name_ru": "Зеленый попугаевый, оч.т.",
+   "hex": "#4F6C33",
+   "dmc_analogs": [
+    {
+     "dmc": "987",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0030",
+   "name_en": "≈ DMC 905",
+   "name_ru": "Зеленый попугаевый, т.",
+   "hex": "#759A3E",
+   "dmc_analogs": [
+    {
+     "dmc": "905",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0031",
+   "name_en": "≈ DMC 718",
+   "name_ru": "Сливовый, ср.",
+   "hex": "#832A58",
+   "dmc_analogs": [
+    {
+     "dmc": "718",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0032",
+   "name_en": "≈ DMC 920",
+   "name_ru": "Медный, ср.",
+   "hex": "#A74F2A",
+   "dmc_analogs": [
+    {
+     "dmc": "920",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0033",
+   "name_en": "≈ DMC 3347",
+   "name_ru": "Зеленый лесной",
+   "hex": "#87A462",
+   "dmc_analogs": [
+    {
+     "dmc": "3347",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0034",
+   "name_en": "≈ DMC 822",
+   "name_ru": "Мокко, ультра светлый",
+   "hex": "#E7E5DD",
+   "dmc_analogs": [
+    {
+     "dmc": "822",
+     "match": "close",
+     "in_palette": true
+    },
+    {
+     "dmc": "3033",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0035",
+   "name_en": "Gamma 0035",
+   "name_ru": "Серо-зеленый, т.",
+   "hex": "#6D6F42",
+   "dmc_analogs": [
+    {
+     "dmc": "3051",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "3346",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0036",
+   "name_en": "≈ DMC 3363",
+   "name_ru": "Сосновый, ср.",
+   "hex": "#72885F",
+   "dmc_analogs": [
+    {
+     "dmc": "3363",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0037",
+   "name_en": "≈ DMC 3727",
+   "name_ru": "Сливовый оч.св.",
+   "hex": "#E9B8D9",
+   "dmc_analogs": [
+    {
+     "dmc": "3727",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0038",
+   "name_en": "Gamma 0038",
+   "name_ru": "Розовато-лиловый, оч.т.",
+   "hex": "#7D3248",
+   "dmc_analogs": [
+    {
+     "dmc": "3803",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0039",
+   "name_en": "≈ DMC 3768",
+   "name_ru": "Серо-зеленый",
+   "hex": "#6B8084",
+   "dmc_analogs": [
+    {
+     "dmc": "3768",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0040",
+   "name_en": "≈ DMC 543",
+   "name_ru": "Кремовый",
+   "hex": "#F8EEDC",
+   "dmc_analogs": [
+    {
+     "dmc": "543",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0041",
+   "name_en": "Gamma 0041",
+   "name_ru": "Лимонный, св.",
+   "hex": "#F6F289",
+   "dmc_analogs": [
+    {
+     "dmc": "165",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0042",
+   "name_en": "≈ DMC 973",
+   "name_ru": "Канареечный, яркий",
+   "hex": "#FFE21A",
+   "dmc_analogs": [
+    {
+     "dmc": "973",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0043",
+   "name_en": "≈ DMC 3823",
+   "name_ru": "Желтый, оч.св.",
+   "hex": "#FFFCDC",
+   "dmc_analogs": [
+    {
+     "dmc": "3823",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0044",
+   "name_en": "≈ DMC 946",
+   "name_ru": "Оранжевый, т.",
+   "hex": "#E15729",
+   "dmc_analogs": [
+    {
+     "dmc": "946",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0045",
+   "name_en": "Gamma 0045",
+   "name_ru": "Абрикосовый, св.",
+   "hex": "#FBCCB8",
+   "dmc_analogs": [
+    {
+     "dmc": "20",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "353",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "3824",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0046",
+   "name_en": "≈ DMC 922",
+   "name_ru": "Терракотовый, св.",
+   "hex": "#D6834D",
+   "dmc_analogs": [
+    {
+     "dmc": "922",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0047",
+   "name_en": "Gamma 0047",
+   "name_ru": "Красного дерева, оч.св.",
+   "hex": "#EBBC9A",
+   "dmc_analogs": []
+  },
+  {
+   "code": "0048",
+   "name_en": "≈ DMC 3826",
+   "name_ru": "Красного дерева, св.",
+   "hex": "#C27D45",
+   "dmc_analogs": [
+    {
+     "dmc": "3826",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0049",
+   "name_en": "≈ DMC 976",
+   "name_ru": "Рыжий",
+   "hex": "#E6973F",
+   "dmc_analogs": [
+    {
+     "dmc": "976",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0050",
+   "name_en": "≈ DMC 437",
+   "name_ru": "Рыжий, св.",
+   "hex": "#E8AA5F",
+   "dmc_analogs": [
+    {
+     "dmc": "437",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0051",
+   "name_en": "Gamma 0051",
+   "name_ru": "Жемчужно-серый, оч.св.",
+   "hex": "#EAC0B4",
+   "dmc_analogs": []
+  },
+  {
+   "code": "0052",
+   "name_en": "≈ DMC 407",
+   "name_ru": "Пустынного песка",
+   "hex": "#D8B39D",
+   "dmc_analogs": [
+    {
+     "dmc": "407",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0053",
+   "name_en": "≈ DMC 452",
+   "name_ru": "Серо-фиолетовый",
+   "hex": "#B6A7A6",
+   "dmc_analogs": [
+    {
+     "dmc": "452",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0054",
+   "name_en": "≈ DMC 437",
+   "name_ru": "Песочный",
+   "hex": "#E1C395",
+   "dmc_analogs": [
+    {
+     "dmc": "437",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0055",
+   "name_en": "≈ DMC 801",
+   "name_ru": "Шоколадный",
+   "hex": "#63461F",
+   "dmc_analogs": [
+    {
+     "dmc": "801",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0056",
+   "name_en": "≈ DMC 3864",
+   "name_ru": "Бежевый т.",
+   "hex": "#C3AD9A",
+   "dmc_analogs": [
+    {
+     "dmc": "3864",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0057",
+   "name_en": "Gamma 0057",
+   "name_ru": "Серо-бежевый т.",
+   "hex": "#B39F8C",
+   "dmc_analogs": [
+    {
+     "dmc": "841",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0058",
+   "name_en": "≈ DMC 3790",
+   "name_ru": "Серо-зеленый т.",
+   "hex": "#978266",
+   "dmc_analogs": [
+    {
+     "dmc": "3790",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0059",
+   "name_en": "≈ DMC 642",
+   "name_ru": "Серо-зеленый",
+   "hex": "#BAB599",
+   "dmc_analogs": [
+    {
+     "dmc": "642",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0060",
+   "name_en": "≈ DMC 646",
+   "name_ru": "Серо-зеленый, т.",
+   "hex": "#97978E",
+   "dmc_analogs": [
+    {
+     "dmc": "646",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0061",
+   "name_en": "≈ DMC 414",
+   "name_ru": "Стальной, т.",
+   "hex": "#95909D",
+   "dmc_analogs": [
+    {
+     "dmc": "414",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0062",
+   "name_en": "≈ DMC 347",
+   "name_ru": "Лососевый, оч.т.",
+   "hex": "#BF3E31",
+   "dmc_analogs": [
+    {
+     "dmc": "347",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0063",
+   "name_en": "≈ DMC 3705",
+   "name_ru": "Рождественский красный, св.",
+   "hex": "#E65952",
+   "dmc_analogs": [
+    {
+     "dmc": "3705",
+     "match": "similar",
+     "in_palette": true
+    },
+    {
+     "dmc": "3801",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0064",
+   "name_en": "≈ DMC 326",
+   "name_ru": "Красный, т.",
+   "hex": "#A92332",
+   "dmc_analogs": [
+    {
+     "dmc": "326",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0065",
+   "name_en": "≈ DMC 3733",
+   "name_ru": "Пыльной розы",
+   "hex": "#EDA6AC",
+   "dmc_analogs": [
+    {
+     "dmc": "3733",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0066",
+   "name_en": "Gamma 0066",
+   "name_ru": "Розы, св.",
+   "hex": "#F7B4B7",
+   "dmc_analogs": [
+    {
+     "dmc": "3326",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "3354",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0067",
+   "name_en": "≈ DMC 3042",
+   "name_ru": "Серо-сиреневый",
+   "hex": "#AB979E",
+   "dmc_analogs": [
+    {
+     "dmc": "3042",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0068",
+   "name_en": "Gamma 0068",
+   "name_ru": "Серо-сиреневый, св.",
+   "hex": "#C1AEC2",
+   "dmc_analogs": [
+    {
+     "dmc": "3836",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0069",
+   "name_en": "≈ DMC 3805",
+   "name_ru": "Фуксия",
+   "hex": "#CE507F",
+   "dmc_analogs": [
+    {
+     "dmc": "3805",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0070",
+   "name_en": "≈ DMC 3806",
+   "name_ru": "Клюквенный, св.",
+   "hex": "#EFA8CA",
+   "dmc_analogs": [
+    {
+     "dmc": "3806",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0071",
+   "name_en": "≈ DMC 602",
+   "name_ru": "Клюквенный",
+   "hex": "#D1466C",
+   "dmc_analogs": [
+    {
+     "dmc": "602",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0072",
+   "name_en": "≈ DMC 3607",
+   "name_ru": "Сливовый, св.",
+   "hex": "#B34E8C",
+   "dmc_analogs": [
+    {
+     "dmc": "3607",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0073",
+   "name_en": "≈ DMC 718",
+   "name_ru": "Сливовый",
+   "hex": "#9F2D6F",
+   "dmc_analogs": [
+    {
+     "dmc": "718",
+     "match": "close",
+     "in_palette": true
+    },
+    {
+     "dmc": "917",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0074",
+   "name_en": "≈ DMC 553",
+   "name_ru": "Фиолетовый",
+   "hex": "#A772A4",
+   "dmc_analogs": [
+    {
+     "dmc": "553",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0075",
+   "name_en": "Gamma 0075",
+   "name_ru": "Фиолетовый, оч.т.",
+   "hex": "#541244",
+   "dmc_analogs": [
+    {
+     "dmc": "550",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0076",
+   "name_en": "Gamma 0076",
+   "name_ru": "Сиреневый, св.",
+   "hex": "#CEB6E4",
+   "dmc_analogs": [
+    {
+     "dmc": "210",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0077",
+   "name_en": "≈ DMC 552",
+   "name_ru": "Фиолетовый",
+   "hex": "#7B3F6C",
+   "dmc_analogs": [
+    {
+     "dmc": "552",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0078",
+   "name_en": "≈ DMC 340",
+   "name_ru": "Сине-фиолетовый",
+   "hex": "#9389C1",
+   "dmc_analogs": [
+    {
+     "dmc": "340",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0079",
+   "name_en": "≈ DMC 333",
+   "name_ru": "Сине-фиолетовый, т.",
+   "hex": "#6C5086",
+   "dmc_analogs": [
+    {
+     "dmc": "333",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0080",
+   "name_en": "Gamma 0080",
+   "name_ru": "Васильковый, св.",
+   "hex": "#7971A0",
+   "dmc_analogs": [
+    {
+     "dmc": "3838",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0081",
+   "name_en": "Gamma 0081",
+   "name_ru": "Лавандово-синий",
+   "hex": "#94A8C9",
+   "dmc_analogs": [
+    {
+     "dmc": "794",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0082",
+   "name_en": "≈ DMC 798",
+   "name_ru": "Васильковый",
+   "hex": "#445997",
+   "dmc_analogs": [
+    {
+     "dmc": "798",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0083",
+   "name_en": "≈ DMC 797",
+   "name_ru": "Синий, т.",
+   "hex": "#181F66",
+   "dmc_analogs": [
+    {
+     "dmc": "797",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0084",
+   "name_en": "≈ DMC 826",
+   "name_ru": "Синий",
+   "hex": "#366390",
+   "dmc_analogs": [
+    {
+     "dmc": "826",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0085",
+   "name_en": "≈ DMC 3844",
+   "name_ru": "Бирюзовый, яркий т.",
+   "hex": "#04ACCE",
+   "dmc_analogs": [
+    {
+     "dmc": "3844",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0086",
+   "name_en": "≈ DMC 3843",
+   "name_ru": "Электрик синий",
+   "hex": "#0064B0",
+   "dmc_analogs": [
+    {
+     "dmc": "3843",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0087",
+   "name_en": "≈ DMC 3845",
+   "name_ru": "Бирюзовый, яркий т.",
+   "hex": "#01CBEC",
+   "dmc_analogs": [
+    {
+     "dmc": "3845",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0088",
+   "name_en": "≈ DMC 910",
+   "name_ru": "Изумрудный",
+   "hex": "#008C4C",
+   "dmc_analogs": [
+    {
+     "dmc": "910",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0089",
+   "name_en": "≈ DMC 367",
+   "name_ru": "Фисташково-зеленый",
+   "hex": "#4C7047",
+   "dmc_analogs": [
+    {
+     "dmc": "367",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0090",
+   "name_en": "Gamma 0090",
+   "name_ru": "Авокадо",
+   "hex": "#798738",
+   "dmc_analogs": [
+    {
+     "dmc": "469",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "470",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0091",
+   "name_en": "≈ DMC 3053",
+   "name_ru": "Серо-зеленый, св.",
+   "hex": "#BAC28B",
+   "dmc_analogs": [
+    {
+     "dmc": "3053",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0092",
+   "name_en": "≈ DMC 370",
+   "name_ru": "Горчичный",
+   "hex": "#9C8C4A",
+   "dmc_analogs": [
+    {
+     "dmc": "370",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0093",
+   "name_en": "≈ DMC 3046",
+   "name_ru": "Песочный",
+   "hex": "#CCBC7D",
+   "dmc_analogs": [
+    {
+     "dmc": "3046",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0094",
+   "name_en": "≈ DMC 830",
+   "name_ru": "Табачный",
+   "hex": "#957B2F",
+   "dmc_analogs": [
+    {
+     "dmc": "830",
+     "match": "similar",
+     "in_palette": true
+    },
+    {
+     "dmc": "831",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0095",
+   "name_en": "Gamma 0095",
+   "name_ru": "Кремовый, св.",
+   "hex": "#ECECD2",
+   "dmc_analogs": [
+    {
+     "dmc": "677",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0096",
+   "name_en": "Gamma 0096",
+   "name_ru": "Бежевый, св.",
+   "hex": "#EDE0BA",
+   "dmc_analogs": [
+    {
+     "dmc": "677",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0097",
+   "name_en": "≈ DMC 783",
+   "name_ru": "Золотисто-коричневый",
+   "hex": "#D19D2F",
+   "dmc_analogs": [
+    {
+     "dmc": "783",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0098",
+   "name_en": "Gamma 0098",
+   "name_ru": "Бежевый",
+   "hex": "#E8D290",
+   "dmc_analogs": [
+    {
+     "dmc": "422",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "3046",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0099",
+   "name_en": "Gamma 0099",
+   "name_ru": "Соломенный",
+   "hex": "#F1D863",
+   "dmc_analogs": [
+    {
+     "dmc": "676",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "3046",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0101",
+   "name_en": "≈ DMC 3078",
+   "name_ru": "Желтый, оч.св.",
+   "hex": "#FFF3AD",
+   "dmc_analogs": [
+    {
+     "dmc": "3078",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0102",
+   "name_en": "Gamma 0102",
+   "name_ru": "Желтый, св.",
+   "hex": "#FDF09C",
+   "dmc_analogs": [
+    {
+     "dmc": "727",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "3078",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0104",
+   "name_en": "≈ DMC 743",
+   "name_ru": "Желтый",
+   "hex": "#FFDA5A",
+   "dmc_analogs": [
+    {
+     "dmc": "743",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0105",
+   "name_en": "Gamma 0105",
+   "name_ru": "Мандариновый",
+   "hex": "#FEBC46",
+   "dmc_analogs": [
+    {
+     "dmc": "972",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0107",
+   "name_en": "Gamma 0107",
+   "name_ru": "Оранжевый",
+   "hex": "#FC9749",
+   "dmc_analogs": [
+    {
+     "dmc": "3853",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0108",
+   "name_en": "≈ DMC 3853",
+   "name_ru": "Рыже-оранжевый",
+   "hex": "#E4752B",
+   "dmc_analogs": [
+    {
+     "dmc": "3853",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0109",
+   "name_en": "≈ DMC 721",
+   "name_ru": "Морковный",
+   "hex": "#EC6810",
+   "dmc_analogs": [
+    {
+     "dmc": "721",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0111",
+   "name_en": "Gamma 0111",
+   "name_ru": "Сиреневый, т.",
+   "hex": "#9F65A4",
+   "dmc_analogs": []
+  },
+  {
+   "code": "0112",
+   "name_en": "≈ DMC 3837",
+   "name_ru": "Сиреневый, оч.т.",
+   "hex": "#7C4087",
+   "dmc_analogs": [
+    {
+     "dmc": "3837",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0114",
+   "name_en": "≈ DMC 3716",
+   "name_ru": "Розовый, св.",
+   "hex": "#FDC1CD",
+   "dmc_analogs": [
+    {
+     "dmc": "3716",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0116",
+   "name_en": "Gamma 0116",
+   "name_ru": "Розовый, яркий",
+   "hex": "#FC6A84",
+   "dmc_analogs": [
+    {
+     "dmc": "602",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "956",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0118",
+   "name_en": "≈ DMC 891",
+   "name_ru": "Розово-красный",
+   "hex": "#EF4949",
+   "dmc_analogs": [
+    {
+     "dmc": "891",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0119",
+   "name_en": "≈ DMC 349",
+   "name_ru": "Рождественский красный, яркий",
+   "hex": "#D82E26",
+   "dmc_analogs": [
+    {
+     "dmc": "349",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0120",
+   "name_en": "≈ DMC 321",
+   "name_ru": "Рождественский красный",
+   "hex": "#CE1F32",
+   "dmc_analogs": [
+    {
+     "dmc": "321",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0150",
+   "name_en": "≈ DMC 3023",
+   "name_ru": "Серый, св.",
+   "hex": "#D0CFC9",
+   "dmc_analogs": [
+    {
+     "dmc": "3023",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0152",
+   "name_en": "≈ DMC 646",
+   "name_ru": "Серый",
+   "hex": "#ABAFA3",
+   "dmc_analogs": [
+    {
+     "dmc": "646",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0154",
+   "name_en": "Gamma 0154",
+   "name_ru": "Серый, т.",
+   "hex": "#6C6E58",
+   "dmc_analogs": [
+    {
+     "dmc": "935",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0155",
+   "name_en": "≈ DMC 935",
+   "name_ru": "Серо-зеленый, оч.т.",
+   "hex": "#4D4C34",
+   "dmc_analogs": [
+    {
+     "dmc": "935",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0201",
+   "name_en": "Gamma 0201",
+   "name_ru": "Пыльной розы, оч.св.",
+   "hex": "#FAD0D5",
+   "dmc_analogs": [
+    {
+     "dmc": "963",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0202",
+   "name_en": "≈ DMC 604",
+   "name_ru": "Розовый",
+   "hex": "#F0B7D2",
+   "dmc_analogs": [
+    {
+     "dmc": "604",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0204",
+   "name_en": "≈ DMC 3806",
+   "name_ru": "Розовый, яркий",
+   "hex": "#EF7BA1",
+   "dmc_analogs": [
+    {
+     "dmc": "3806",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0206",
+   "name_en": "≈ DMC 12",
+   "name_ru": "Желтый",
+   "hex": "#EEF55E",
+   "dmc_analogs": [
+    {
+     "dmc": "12",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0207",
+   "name_en": "≈ DMC 704",
+   "name_ru": "Салатовый",
+   "hex": "#BAD765",
+   "dmc_analogs": [
+    {
+     "dmc": "704",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0209",
+   "name_en": "≈ DMC 703",
+   "name_ru": "Зеленый, яркий",
+   "hex": "#70B145",
+   "dmc_analogs": [
+    {
+     "dmc": "703",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0210",
+   "name_en": "≈ DMC 702",
+   "name_ru": "Травяной",
+   "hex": "#3E9730",
+   "dmc_analogs": [
+    {
+     "dmc": "702",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0212",
+   "name_en": "≈ DMC 505",
+   "name_ru": "Зеленый, т.",
+   "hex": "#3E7D45",
+   "dmc_analogs": [
+    {
+     "dmc": "505",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0213",
+   "name_en": "Gamma 0213",
+   "name_ru": "Зеленый, оч.т.",
+   "hex": "#2D5F3A",
+   "dmc_analogs": []
+  },
+  {
+   "code": "0214",
+   "name_en": "Gamma 0214",
+   "name_ru": "Охра",
+   "hex": "#D59C4C",
+   "dmc_analogs": [
+    {
+     "dmc": "729",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "783",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0215",
+   "name_en": "Gamma 0215",
+   "name_ru": "Охра, т.",
+   "hex": "#BA8225",
+   "dmc_analogs": [
+    {
+     "dmc": "3829",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0216",
+   "name_en": "≈ DMC 434",
+   "name_ru": "Охра, оч.т.",
+   "hex": "#936626",
+   "dmc_analogs": [
+    {
+     "dmc": "434",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0217",
+   "name_en": "Gamma 0217",
+   "name_ru": "Коричневый, св.",
+   "hex": "#7A5127",
+   "dmc_analogs": [
+    {
+     "dmc": "3862",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0219",
+   "name_en": "Gamma 0219",
+   "name_ru": "Коричневый",
+   "hex": "#653C1E",
+   "dmc_analogs": []
+  },
+  {
+   "code": "0220",
+   "name_en": "≈ DMC 838",
+   "name_ru": "Коричневый, т.",
+   "hex": "#502F1B",
+   "dmc_analogs": [
+    {
+     "dmc": "838",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0301",
+   "name_en": "≈ DMC 775",
+   "name_ru": "Голубой, оч.св.",
+   "hex": "#CBDDE7",
+   "dmc_analogs": [
+    {
+     "dmc": "775",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0302",
+   "name_en": "≈ DMC 3840",
+   "name_ru": "Голубой",
+   "hex": "#C1D4EC",
+   "dmc_analogs": [
+    {
+     "dmc": "3840",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0304",
+   "name_en": "≈ DMC 322",
+   "name_ru": "Синий, св.",
+   "hex": "#6C91C0",
+   "dmc_analogs": [
+    {
+     "dmc": "322",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0306",
+   "name_en": "≈ DMC 3885",
+   "name_ru": "Синий",
+   "hex": "#2C4180",
+   "dmc_analogs": [
+    {
+     "dmc": "824",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "3885",
+     "match": "similar",
+     "in_palette": false
+    }
+   ]
+  },
+  {
+   "code": "0308",
+   "name_en": "Gamma 0308",
+   "name_ru": "Синий оч.т.",
+   "hex": "#161151",
+   "dmc_analogs": [
+    {
+     "dmc": "791",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0309",
+   "name_en": "≈ DMC 819",
+   "name_ru": "Персиковый, оч.св.",
+   "hex": "#FEEBE2",
+   "dmc_analogs": [
+    {
+     "dmc": "819",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0310",
+   "name_en": "≈ DMC 353",
+   "name_ru": "Персиковый, св.",
+   "hex": "#FBDBCD",
+   "dmc_analogs": [
+    {
+     "dmc": "353",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0312",
+   "name_en": "≈ DMC 352",
+   "name_ru": "Персиковый",
+   "hex": "#FBBE9D",
+   "dmc_analogs": [
+    {
+     "dmc": "352",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0314",
+   "name_en": "Gamma 0314",
+   "name_ru": "Коралловый",
+   "hex": "#F78465",
+   "dmc_analogs": [
+    {
+     "dmc": "3340",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0315",
+   "name_en": "Gamma 0315",
+   "name_ru": "Красно-оранжевый",
+   "hex": "#F06E46",
+   "dmc_analogs": [
+    {
+     "dmc": "351",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "3340",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0316",
+   "name_en": "Gamma 0316",
+   "name_ru": "Зеленый, т.",
+   "hex": "#9BD390",
+   "dmc_analogs": [
+    {
+     "dmc": "703",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0319",
+   "name_en": "Gamma 0319",
+   "name_ru": "Рождественский зеленый, оч.св.",
+   "hex": "#50A348",
+   "dmc_analogs": [
+    {
+     "dmc": "702",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0321",
+   "name_en": "≈ DMC 700",
+   "name_ru": "Рождественский зеленый, св.",
+   "hex": "#007A3F",
+   "dmc_analogs": [
+    {
+     "dmc": "700",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0402",
+   "name_en": "Gamma 0402",
+   "name_ru": "Розового цикламена",
+   "hex": "#F19AC2",
+   "dmc_analogs": [
+    {
+     "dmc": "3806",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0404",
+   "name_en": "Gamma 0404",
+   "name_ru": "Малиновый",
+   "hex": "#CA0B51",
+   "dmc_analogs": [
+    {
+     "dmc": "600",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0406",
+   "name_en": "Gamma 0406",
+   "name_ru": "Вишневый",
+   "hex": "#822741",
+   "dmc_analogs": [
+    {
+     "dmc": "777",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0407",
+   "name_en": "≈ DMC 777",
+   "name_ru": "Гранатовый",
+   "hex": "#711F2E",
+   "dmc_analogs": [
+    {
+     "dmc": "777",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0409",
+   "name_en": "≈ DMC 814",
+   "name_ru": "Гранатовый, т.",
+   "hex": "#5F1F2C",
+   "dmc_analogs": [
+    {
+     "dmc": "814",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0410",
+   "name_en": "Gamma 0410",
+   "name_ru": "Гранатовый, оч.т.",
+   "hex": "#4E1622",
+   "dmc_analogs": [
+    {
+     "dmc": "814",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0411",
+   "name_en": "Gamma 0411",
+   "name_ru": "Зеленый, св.",
+   "hex": "#96C59D",
+   "dmc_analogs": [
+    {
+     "dmc": "320",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0414",
+   "name_en": "Gamma 0414",
+   "name_ru": "Изумрудный, т.",
+   "hex": "#007C3D",
+   "dmc_analogs": [
+    {
+     "dmc": "909",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "3818",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0415",
+   "name_en": "≈ DMC B5200",
+   "name_ru": "Белый",
+   "hex": "#FFFFFF",
+   "dmc_analogs": [
+    {
+     "dmc": "B5200",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0416",
+   "name_en": "Gamma 0416",
+   "name_ru": "Фиолетово-синий, св.",
+   "hex": "#E0DEE0",
+   "dmc_analogs": []
+  },
+  {
+   "code": "0417",
+   "name_en": "Gamma 0417",
+   "name_ru": "Фиолетово-синий",
+   "hex": "#CCC1D0",
+   "dmc_analogs": [
+    {
+     "dmc": "3042",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0419",
+   "name_en": "Gamma 0419",
+   "name_ru": "Фиолетово-синий, т.",
+   "hex": "#6F6577",
+   "dmc_analogs": []
+  },
+  {
+   "code": "0420",
+   "name_en": "≈ DMC 310",
+   "name_ru": "Черный",
+   "hex": "#000000",
+   "dmc_analogs": [
+    {
+     "dmc": "310",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0500",
+   "name_en": "Gamma 0500",
+   "name_ru": "Желто-зеленый, оч.св.",
+   "hex": "#F3F6D4",
+   "dmc_analogs": [
+    {
+     "dmc": "10",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0501",
+   "name_en": "≈ DMC 14",
+   "name_ru": "Салатовый, св.",
+   "hex": "#D9E8A9",
+   "dmc_analogs": [
+    {
+     "dmc": "14",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0502",
+   "name_en": "Gamma 0502",
+   "name_ru": "Салатовый",
+   "hex": "#ABD58B",
+   "dmc_analogs": []
+  },
+  {
+   "code": "0504",
+   "name_en": "Gamma 0504",
+   "name_ru": "Изумрудный",
+   "hex": "#428051",
+   "dmc_analogs": [
+    {
+     "dmc": "911",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0506",
+   "name_en": "Gamma 0506",
+   "name_ru": "Аквамарин",
+   "hex": "#00765C",
+   "dmc_analogs": [
+    {
+     "dmc": "991",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0512",
+   "name_en": "≈ DMC 517",
+   "name_ru": "Синий, св.",
+   "hex": "#5A82A2",
+   "dmc_analogs": [
+    {
+     "dmc": "517",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0513",
+   "name_en": "Gamma 0513",
+   "name_ru": "Синий",
+   "hex": "#166D92",
+   "dmc_analogs": [
+    {
+     "dmc": "3760",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0514",
+   "name_en": "Gamma 0514",
+   "name_ru": "Лимонный, св.",
+   "hex": "#FFF276",
+   "dmc_analogs": [
+    {
+     "dmc": "3889",
+     "match": "different",
+     "in_palette": false
+    }
+   ]
+  },
+  {
+   "code": "0516",
+   "name_en": "≈ DMC 973",
+   "name_ru": "Желтый",
+   "hex": "#FBDF0D",
+   "dmc_analogs": [
+    {
+     "dmc": "973",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0605",
+   "name_en": "Gamma 0605",
+   "name_ru": "Морской воды",
+   "hex": "#8FD3D4",
+   "dmc_analogs": [
+    {
+     "dmc": "959",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0606",
+   "name_en": "≈ DMC 958",
+   "name_ru": "Морской воды, т.",
+   "hex": "#51C0BB",
+   "dmc_analogs": [
+    {
+     "dmc": "958",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0609",
+   "name_en": "Gamma 0609",
+   "name_ru": "Сливовый, оч.св.",
+   "hex": "#C07BA3",
+   "dmc_analogs": []
+  },
+  {
+   "code": "0611",
+   "name_en": "Gamma 0611",
+   "name_ru": "Сливовый, св.",
+   "hex": "#B04A83",
+   "dmc_analogs": [
+    {
+     "dmc": "718",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0613",
+   "name_en": "Gamma 0613",
+   "name_ru": "Сливковый, св.",
+   "hex": "#B3C859",
+   "dmc_analogs": [
+    {
+     "dmc": "989",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0614",
+   "name_en": "Gamma 0614",
+   "name_ru": "Оливковый",
+   "hex": "#78983B",
+   "dmc_analogs": [
+    {
+     "dmc": "470",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0616",
+   "name_en": "Gamma 0616",
+   "name_ru": "Хаки, оч.т.",
+   "hex": "#33532B",
+   "dmc_analogs": [
+    {
+     "dmc": "3345",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0644",
+   "name_en": "Gamma 0644",
+   "name_ru": "Серых ракушек",
+   "hex": "#C2B9A5",
+   "dmc_analogs": [
+    {
+     "dmc": "642",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0652",
+   "name_en": "≈ DMC 165",
+   "name_ru": "Оливково-зеленый, оч.св.",
+   "hex": "#EADE77",
+   "dmc_analogs": [
+    {
+     "dmc": "165",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0653",
+   "name_en": "Gamma 0653",
+   "name_ru": "Оливково-зеленый, св.",
+   "hex": "#C9B639",
+   "dmc_analogs": [
+    {
+     "dmc": "734",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0654",
+   "name_en": "≈ DMC 832",
+   "name_ru": "Оливково-золотой",
+   "hex": "#B19A3F",
+   "dmc_analogs": [
+    {
+     "dmc": "832",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0655",
+   "name_en": "Gamma 0655",
+   "name_ru": "Оливково-золотой, т.",
+   "hex": "#8D7529",
+   "dmc_analogs": [
+    {
+     "dmc": "831",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0657",
+   "name_en": "Gamma 0657",
+   "name_ru": "Кофейный, т.",
+   "hex": "#7B5E26",
+   "dmc_analogs": [
+    {
+     "dmc": "3781",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0661",
+   "name_en": "≈ DMC 928",
+   "name_ru": "Серо-зеленый, оч.св.",
+   "hex": "#E5EAE9",
+   "dmc_analogs": [
+    {
+     "dmc": "928",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0662",
+   "name_en": "≈ DMC 927",
+   "name_ru": "Серо-зеленый, св.",
+   "hex": "#C5D2CF",
+   "dmc_analogs": [
+    {
+     "dmc": "927",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0663",
+   "name_en": "≈ DMC 927",
+   "name_ru": "Серо-зеленый",
+   "hex": "#A7BEC2",
+   "dmc_analogs": [
+    {
+     "dmc": "927",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0664",
+   "name_en": "≈ DMC 3768",
+   "name_ru": "Серо-зеленый, т.",
+   "hex": "#7C999B",
+   "dmc_analogs": [
+    {
+     "dmc": "3768",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0665",
+   "name_en": "Gamma 0665",
+   "name_ru": "Серо-зеленый, оч.т.",
+   "hex": "#5F7171",
+   "dmc_analogs": []
+  },
+  {
+   "code": "0666",
+   "name_en": "Gamma 0666",
+   "name_ru": "Серо-зеленый, оч.оч.т.",
+   "hex": "#3B4F45",
+   "dmc_analogs": []
+  },
+  {
+   "code": "0670",
+   "name_en": "≈ DMC 3033",
+   "name_ru": "Серых ракушек, оч.св.",
+   "hex": "#E3DCDB",
+   "dmc_analogs": [
+    {
+     "dmc": "3033",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0672",
+   "name_en": "≈ DMC 07",
+   "name_ru": "Серых ракушек, св.",
+   "hex": "#C5B6B4",
+   "dmc_analogs": [
+    {
+     "dmc": "07",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0673",
+   "name_en": "≈ DMC 07",
+   "name_ru": "Серых ракушек",
+   "hex": "#A59993",
+   "dmc_analogs": [
+    {
+     "dmc": "07",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0674",
+   "name_en": "Gamma 0674",
+   "name_ru": "Серых ракушек, т.",
+   "hex": "#978E87",
+   "dmc_analogs": []
+  },
+  {
+   "code": "0676",
+   "name_en": "Gamma 0676",
+   "name_ru": "Серых ракушек, оч.т.",
+   "hex": "#615145",
+   "dmc_analogs": []
+  },
+  {
+   "code": "0703",
+   "name_en": "≈ DMC 754",
+   "name_ru": "Персиковый",
+   "hex": "#FDBCA1",
+   "dmc_analogs": [
+    {
+     "dmc": "754",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0705",
+   "name_en": "≈ DMC 21",
+   "name_ru": "Кораллово-красный, св.",
+   "hex": "#E6876C",
+   "dmc_analogs": [
+    {
+     "dmc": "21",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0707",
+   "name_en": "≈ DMC 351",
+   "name_ru": "Кораллово-красный",
+   "hex": "#E46647",
+   "dmc_analogs": [
+    {
+     "dmc": "351",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0708",
+   "name_en": "Gamma 0708",
+   "name_ru": "Кораллово-красный, оч.т.",
+   "hex": "#C24731",
+   "dmc_analogs": [
+    {
+     "dmc": "347",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0709",
+   "name_en": "≈ DMC 816",
+   "name_ru": "Рождественский красный",
+   "hex": "#98232C",
+   "dmc_analogs": [
+    {
+     "dmc": "816",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0715",
+   "name_en": "Gamma 0715",
+   "name_ru": "Фисташково-зеленый, оч.св.",
+   "hex": "#CCDCBE",
+   "dmc_analogs": [
+    {
+     "dmc": "368",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "523",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0716",
+   "name_en": "≈ DMC 368",
+   "name_ru": "Фисташково-зеленый, св.",
+   "hex": "#91AB84",
+   "dmc_analogs": [
+    {
+     "dmc": "368",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0717",
+   "name_en": "≈ DMC 987",
+   "name_ru": "Зеленый лесной",
+   "hex": "#76996C",
+   "dmc_analogs": [
+    {
+     "dmc": "987",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0718",
+   "name_en": "≈ DMC 987",
+   "name_ru": "Зеленый лесной, т.",
+   "hex": "#568357",
+   "dmc_analogs": [
+    {
+     "dmc": "987",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0719",
+   "name_en": "≈ DMC 895",
+   "name_ru": "Фисташково-зеленый, оч.т.",
+   "hex": "#3E5A2F",
+   "dmc_analogs": [
+    {
+     "dmc": "895",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0720",
+   "name_en": "Gamma 0720",
+   "name_ru": "Зеленый, оч.оч.т.",
+   "hex": "#29542F",
+   "dmc_analogs": [
+    {
+     "dmc": "895",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0725",
+   "name_en": "Gamma 0725",
+   "name_ru": "Сиреневый, св.",
+   "hex": "#C7BAC7",
+   "dmc_analogs": [
+    {
+     "dmc": "453",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "3743",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0727",
+   "name_en": "Gamma 0727",
+   "name_ru": "Сиреневый",
+   "hex": "#AE99B1",
+   "dmc_analogs": [
+    {
+     "dmc": "554",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0729",
+   "name_en": "Gamma 0729",
+   "name_ru": "Фиолетовый, т.",
+   "hex": "#917297",
+   "dmc_analogs": []
+  },
+  {
+   "code": "0752",
+   "name_en": "≈ DMC 928",
+   "name_ru": "Нежно голубой, оч.св.",
+   "hex": "#E8EDF3",
+   "dmc_analogs": [
+    {
+     "dmc": "928",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0753",
+   "name_en": "≈ DMC 3753",
+   "name_ru": "Нежно голубой, св.",
+   "hex": "#CEDDEA",
+   "dmc_analogs": [
+    {
+     "dmc": "168",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "3753",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0754",
+   "name_en": "≈ DMC 318",
+   "name_ru": "Античный синий, св.",
+   "hex": "#BBC8D6",
+   "dmc_analogs": [
+    {
+     "dmc": "318",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0755",
+   "name_en": "≈ DMC 932",
+   "name_ru": "Античный синий",
+   "hex": "#A4B5C6",
+   "dmc_analogs": [
+    {
+     "dmc": "932",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0756",
+   "name_en": "Gamma 0756",
+   "name_ru": "Васильковый, св.",
+   "hex": "#7D98B5",
+   "dmc_analogs": [
+    {
+     "dmc": "794",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0757",
+   "name_en": "Gamma 0757",
+   "name_ru": "Синий, св.",
+   "hex": "#4C698C",
+   "dmc_analogs": [
+    {
+     "dmc": "322",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0758",
+   "name_en": "Gamma 0758",
+   "name_ru": "Серо-синий",
+   "hex": "#3B586D",
+   "dmc_analogs": []
+  },
+  {
+   "code": "0759",
+   "name_en": "Gamma 0759",
+   "name_ru": "Синий яркий",
+   "hex": "#073563",
+   "dmc_analogs": []
+  },
+  {
+   "code": "0765",
+   "name_en": "≈ DMC 225",
+   "name_ru": "Розово-бежевый, св.",
+   "hex": "#ECD0C4",
+   "dmc_analogs": [
+    {
+     "dmc": "225",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0767",
+   "name_en": "≈ DMC 3859",
+   "name_ru": "Терракотовый, св.",
+   "hex": "#C4856F",
+   "dmc_analogs": [
+    {
+     "dmc": "3859",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0768",
+   "name_en": "Gamma 0768",
+   "name_ru": "Терракотовый",
+   "hex": "#A06757",
+   "dmc_analogs": [
+    {
+     "dmc": "3772",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "3778",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0771",
+   "name_en": "Gamma 0771",
+   "name_ru": "Красной меди, т.",
+   "hex": "#8C3B1A",
+   "dmc_analogs": [
+    {
+     "dmc": "918",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0772",
+   "name_en": "Gamma 0772",
+   "name_ru": "Розового дерева, т.",
+   "hex": "#804133",
+   "dmc_analogs": []
+  },
+  {
+   "code": "0802",
+   "name_en": "Gamma 0802",
+   "name_ru": "Желто-коричневый, оч.св.",
+   "hex": "#E2D1B2",
+   "dmc_analogs": [
+    {
+     "dmc": "739",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0803",
+   "name_en": "Gamma 0803",
+   "name_ru": "Желто-коричневый, св.",
+   "hex": "#D8BF95",
+   "dmc_analogs": [
+    {
+     "dmc": "738",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0804",
+   "name_en": "≈ DMC 422",
+   "name_ru": "Желто-коричневый",
+   "hex": "#D1B77F",
+   "dmc_analogs": [
+    {
+     "dmc": "422",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0805",
+   "name_en": "≈ DMC 167",
+   "name_ru": "Желто-коричневый, т.",
+   "hex": "#C3A070",
+   "dmc_analogs": [
+    {
+     "dmc": "167",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0806",
+   "name_en": "Gamma 0806",
+   "name_ru": "Желто-коричневый, оч.т.",
+   "hex": "#BB935C",
+   "dmc_analogs": [
+    {
+     "dmc": "167",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0807",
+   "name_en": "≈ DMC 167",
+   "name_ru": "Желто-коричневый, оч.т.",
+   "hex": "#A47D4B",
+   "dmc_analogs": [
+    {
+     "dmc": "167",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0808",
+   "name_en": "Gamma 0808",
+   "name_ru": "Коричневый, св.",
+   "hex": "#845F2E",
+   "dmc_analogs": [
+    {
+     "dmc": "3862",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0809",
+   "name_en": "Gamma 0809",
+   "name_ru": "Коричневый",
+   "hex": "#775437",
+   "dmc_analogs": []
+  },
+  {
+   "code": "0811",
+   "name_en": "≈ DMC 938",
+   "name_ru": "Кофейный, т.",
+   "hex": "#573C2A",
+   "dmc_analogs": [
+    {
+     "dmc": "938",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0812",
+   "name_en": "Gamma 0812",
+   "name_ru": "Кофейный, оч.т.",
+   "hex": "#3B2811",
+   "dmc_analogs": [
+    {
+     "dmc": "838",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0815",
+   "name_en": "Gamma 0815",
+   "name_ru": "Авокадо, оч.св.",
+   "hex": "#F9F5B6",
+   "dmc_analogs": [
+    {
+     "dmc": "165",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0816",
+   "name_en": "≈ DMC 11",
+   "name_ru": "Авокадо, оч.св.",
+   "hex": "#DEE077",
+   "dmc_analogs": [
+    {
+     "dmc": "11",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0817",
+   "name_en": "≈ DMC 472",
+   "name_ru": "Авокадо, св.",
+   "hex": "#D2D057",
+   "dmc_analogs": [
+    {
+     "dmc": "472",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0818",
+   "name_en": "≈ DMC 581",
+   "name_ru": "Авокадо",
+   "hex": "#A8B144",
+   "dmc_analogs": [
+    {
+     "dmc": "581",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0820",
+   "name_en": "≈ DMC 580",
+   "name_ru": "Авокадо, т.",
+   "hex": "#7A8035",
+   "dmc_analogs": [
+    {
+     "dmc": "580",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0821",
+   "name_en": "≈ DMC 937",
+   "name_ru": "Авокадо, оч.т.",
+   "hex": "#4F5925",
+   "dmc_analogs": [
+    {
+     "dmc": "937",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0823",
+   "name_en": "≈ DMC 3051",
+   "name_ru": "Авокадо, оч.оч.т.",
+   "hex": "#2E3D1A",
+   "dmc_analogs": [
+    {
+     "dmc": "3051",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0852",
+   "name_en": "Gamma 0852",
+   "name_ru": "Небесно-голубой, оч.св.",
+   "hex": "#D3E9E7",
+   "dmc_analogs": [
+    {
+     "dmc": "747",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "3811",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0853",
+   "name_en": "≈ DMC 3811",
+   "name_ru": "Бирюзовый, св.",
+   "hex": "#C4E7E8",
+   "dmc_analogs": [
+    {
+     "dmc": "3811",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0854",
+   "name_en": "≈ DMC 598",
+   "name_ru": "Бирюзовый",
+   "hex": "#A5DBDE",
+   "dmc_analogs": [
+    {
+     "dmc": "598",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0855",
+   "name_en": "≈ DMC 3766",
+   "name_ru": "Бирюзовый, т.",
+   "hex": "#7CBEC6",
+   "dmc_analogs": [
+    {
+     "dmc": "3766",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0856",
+   "name_en": "≈ DMC 3810",
+   "name_ru": "Морская волна, св.",
+   "hex": "#4FA1A9",
+   "dmc_analogs": [
+    {
+     "dmc": "3810",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0857",
+   "name_en": "≈ DMC 3809",
+   "name_ru": "Морская волна",
+   "hex": "#1C869B",
+   "dmc_analogs": [
+    {
+     "dmc": "3809",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0858",
+   "name_en": "≈ DMC 3808",
+   "name_ru": "Морская волна, т.",
+   "hex": "#036A78",
+   "dmc_analogs": [
+    {
+     "dmc": "3808",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0859",
+   "name_en": "Gamma 0859",
+   "name_ru": "Морская волна, оч.т.",
+   "hex": "#005868",
+   "dmc_analogs": [
+    {
+     "dmc": "3808",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0860",
+   "name_en": "Gamma 0860",
+   "name_ru": "Морская волна, оч.оч.т.",
+   "hex": "#0C464B",
+   "dmc_analogs": [
+    {
+     "dmc": "3808",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0865",
+   "name_en": "Gamma 0865",
+   "name_ru": "Гранатовый, св.",
+   "hex": "#AC544C",
+   "dmc_analogs": [
+    {
+     "dmc": "221",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "3721",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0867",
+   "name_en": "≈ DMC 816",
+   "name_ru": "Гранатовый, св.",
+   "hex": "#9D3030",
+   "dmc_analogs": [
+    {
+     "dmc": "816",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0869",
+   "name_en": "≈ DMC 815",
+   "name_ru": "Гранатовый",
+   "hex": "#811024",
+   "dmc_analogs": [
+    {
+     "dmc": "815",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0870",
+   "name_en": "≈ DMC 814",
+   "name_ru": "Гранатовый, т.",
+   "hex": "#4F080C",
+   "dmc_analogs": [
+    {
+     "dmc": "814",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0871",
+   "name_en": "Gamma 0871",
+   "name_ru": "Гранатовый, оч.т.",
+   "hex": "#450011",
+   "dmc_analogs": []
+  },
+  {
+   "code": "0875",
+   "name_en": "Gamma 0875",
+   "name_ru": "Грязно розовый, св.",
+   "hex": "#E9C4C9",
+   "dmc_analogs": [
+    {
+     "dmc": "778",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0876",
+   "name_en": "Gamma 0876",
+   "name_ru": "Грязно розовый",
+   "hex": "#DDB3B1",
+   "dmc_analogs": []
+  },
+  {
+   "code": "0877",
+   "name_en": "Gamma 0877",
+   "name_ru": "Грязно розовый, оч.т.",
+   "hex": "#BB7F83",
+   "dmc_analogs": [
+    {
+     "dmc": "152",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0879",
+   "name_en": "Gamma 0879",
+   "name_ru": "Грязно розовый, оч.оч.т.",
+   "hex": "#874C49",
+   "dmc_analogs": [
+    {
+     "dmc": "3726",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0902",
+   "name_en": "≈ DMC 225",
+   "name_ru": "Нежно розовый",
+   "hex": "#F9D6DD",
+   "dmc_analogs": [
+    {
+     "dmc": "225",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0904",
+   "name_en": "≈ DMC 3354",
+   "name_ru": "Нежно розовый, т.",
+   "hex": "#F1B3BF",
+   "dmc_analogs": [
+    {
+     "dmc": "3354",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0905",
+   "name_en": "≈ DMC 3688",
+   "name_ru": "Розовато-лиловый, св.",
+   "hex": "#E6849A",
+   "dmc_analogs": [
+    {
+     "dmc": "3688",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0906",
+   "name_en": "≈ DMC 3687",
+   "name_ru": "Розовато-лиловый",
+   "hex": "#C2596D",
+   "dmc_analogs": [
+    {
+     "dmc": "3687",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0907",
+   "name_en": "Gamma 0907",
+   "name_ru": "Розовато-лиловый, т.",
+   "hex": "#912644",
+   "dmc_analogs": [
+    {
+     "dmc": "718",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "917",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0908",
+   "name_en": "≈ DMC 3685",
+   "name_ru": "Розовато-лиловый, оч. т.",
+   "hex": "#742338",
+   "dmc_analogs": [
+    {
+     "dmc": "3685",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0909",
+   "name_en": "Gamma 0909",
+   "name_ru": "Красного винограда, оч.т.",
+   "hex": "#581727",
+   "dmc_analogs": []
+  },
+  {
+   "code": "0915",
+   "name_en": "Gamma 0915",
+   "name_ru": "Мокко, св.",
+   "hex": "#D2CABA",
+   "dmc_analogs": [
+    {
+     "dmc": "642",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0917",
+   "name_en": "≈ DMC 640",
+   "name_ru": "Тускло-коричневый",
+   "hex": "#9E9072",
+   "dmc_analogs": [
+    {
+     "dmc": "640",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0919",
+   "name_en": "Gamma 0919",
+   "name_ru": "Тускло-коричневый, т.",
+   "hex": "#74623F",
+   "dmc_analogs": []
+  },
+  {
+   "code": "0924",
+   "name_en": "Gamma 0924",
+   "name_ru": "Рыжевато-коричневый",
+   "hex": "#E3BE8E",
+   "dmc_analogs": []
+  },
+  {
+   "code": "0925",
+   "name_en": "Gamma 0925",
+   "name_ru": "Пустынного песка",
+   "hex": "#CDA072",
+   "dmc_analogs": [
+    {
+     "dmc": "436",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0926",
+   "name_en": "Gamma 0926",
+   "name_ru": "Золотовато-коричневый, св.",
+   "hex": "#C38C55",
+   "dmc_analogs": [
+    {
+     "dmc": "434",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "435",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0927",
+   "name_en": "Gamma 0927",
+   "name_ru": "Золотовато-коричневый",
+   "hex": "#A96D32",
+   "dmc_analogs": []
+  },
+  {
+   "code": "0928",
+   "name_en": "Gamma 0928",
+   "name_ru": "Золотовато-коричневый, т.",
+   "hex": "#945C2D",
+   "dmc_analogs": [
+    {
+     "dmc": "433",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0929",
+   "name_en": "Gamma 0929",
+   "name_ru": "Коричневый",
+   "hex": "#825534",
+   "dmc_analogs": [
+    {
+     "dmc": "801",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0930",
+   "name_en": "Gamma 0930",
+   "name_ru": "Красного дерева, оч.т.",
+   "hex": "#603920",
+   "dmc_analogs": [
+    {
+     "dmc": "938",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0953",
+   "name_en": "Gamma 0953",
+   "name_ru": "Сине-зеленый, оч.св.",
+   "hex": "#D1E2D7",
+   "dmc_analogs": [
+    {
+     "dmc": "3813",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0954",
+   "name_en": "≈ DMC 3817",
+   "name_ru": "Сине-зеленый",
+   "hex": "#8EBEA9",
+   "dmc_analogs": [
+    {
+     "dmc": "3817",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0956",
+   "name_en": "Gamma 0956",
+   "name_ru": "Серовато-зеленый",
+   "hex": "#488269",
+   "dmc_analogs": [
+    {
+     "dmc": "163",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0957",
+   "name_en": "Gamma 0957",
+   "name_ru": "Серовато-зеленый, т.",
+   "hex": "#496F5C",
+   "dmc_analogs": [
+    {
+     "dmc": "561",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0958",
+   "name_en": "Gamma 0958",
+   "name_ru": "Нефрит, оч.т.",
+   "hex": "#35513B",
+   "dmc_analogs": [
+    {
+     "dmc": "319",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0960",
+   "name_en": "≈ DMC 319",
+   "name_ru": "Зеленый, оч.т.",
+   "hex": "#14361E",
+   "dmc_analogs": [
+    {
+     "dmc": "319",
+     "match": "similar",
+     "in_palette": true
+    },
+    {
+     "dmc": "500",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0966",
+   "name_en": "≈ DMC 02",
+   "name_ru": "Жемчужно-серый",
+   "hex": "#E6E9EA",
+   "dmc_analogs": [
+    {
+     "dmc": "02",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0967",
+   "name_en": "Gamma 0967",
+   "name_ru": "Жемчужно-серый, т.",
+   "hex": "#CCD5DA",
+   "dmc_analogs": [
+    {
+     "dmc": "168",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0969",
+   "name_en": "Gamma 0969",
+   "name_ru": "Жемчужно-серый, оч.т.",
+   "hex": "#ABB3BD",
+   "dmc_analogs": [
+    {
+     "dmc": "169",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0970",
+   "name_en": "Gamma 0970",
+   "name_ru": "Античный синий",
+   "hex": "#8F9CA7",
+   "dmc_analogs": [
+    {
+     "dmc": "3768",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0971",
+   "name_en": "Gamma 0971",
+   "name_ru": "Античный синий, т.",
+   "hex": "#78828F",
+   "dmc_analogs": [
+    {
+     "dmc": "3768",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "0972",
+   "name_en": "≈ DMC 930",
+   "name_ru": "Античный синий, оч.т.",
+   "hex": "#444D58",
+   "dmc_analogs": [
+    {
+     "dmc": "930",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "1095",
+   "name_en": "≈ DMC 211",
+   "name_ru": "Лаванда, св.",
+   "hex": "#D0C8E4",
+   "dmc_analogs": [
+    {
+     "dmc": "211",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "2125",
+   "name_en": "Gamma 2125",
+   "name_ru": "Старого золота, св.",
+   "hex": "#EED7A1",
+   "dmc_analogs": [
+    {
+     "dmc": "738",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "2130",
+   "name_en": "Gamma 2130",
+   "name_ru": "Старого золота",
+   "hex": "#DBAF69",
+   "dmc_analogs": [
+    {
+     "dmc": "3045",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "2135",
+   "name_en": "≈ DMC 729",
+   "name_ru": "Топаз, оч.т.",
+   "hex": "#C4944F",
+   "dmc_analogs": [
+    {
+     "dmc": "729",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3010",
+   "name_en": "≈ DMC 950",
+   "name_ru": "Лососевый, оч.св.",
+   "hex": "#FCDCDA",
+   "dmc_analogs": [
+    {
+     "dmc": "950",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3011",
+   "name_en": "≈ DMC 224",
+   "name_ru": "Лососевый, св.",
+   "hex": "#F4C4C1",
+   "dmc_analogs": [
+    {
+     "dmc": "224",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3012",
+   "name_en": "≈ DMC 760",
+   "name_ru": "Лососевый",
+   "hex": "#E29690",
+   "dmc_analogs": [
+    {
+     "dmc": "760",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3013",
+   "name_en": "≈ DMC 224",
+   "name_ru": "Грязно розовый, св.",
+   "hex": "#E4B9B6",
+   "dmc_analogs": [
+    {
+     "dmc": "224",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3014",
+   "name_en": "Gamma 3014",
+   "name_ru": "Грязно розовый",
+   "hex": "#C57E7A",
+   "dmc_analogs": [
+    {
+     "dmc": "223",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3015",
+   "name_en": "≈ DMC 223",
+   "name_ru": "Грязно розовый, т.",
+   "hex": "#A45D55",
+   "dmc_analogs": [
+    {
+     "dmc": "223",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3016",
+   "name_en": "≈ DMC 778",
+   "name_ru": "Розово-лиловый, св.",
+   "hex": "#E6BCC3",
+   "dmc_analogs": [
+    {
+     "dmc": "778",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3017",
+   "name_en": "≈ DMC 3041",
+   "name_ru": "Сливовый",
+   "hex": "#966E6E",
+   "dmc_analogs": [
+    {
+     "dmc": "3041",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3018",
+   "name_en": "≈ DMC 3045",
+   "name_ru": "Желтовато-бежевый, т.",
+   "hex": "#B19563",
+   "dmc_analogs": [
+    {
+     "dmc": "3045",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3019",
+   "name_en": "≈ DMC 680",
+   "name_ru": "Старого золота",
+   "hex": "#CC993D",
+   "dmc_analogs": [
+    {
+     "dmc": "680",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3020",
+   "name_en": "≈ DMC 3820",
+   "name_ru": "Соломенный",
+   "hex": "#DDB442",
+   "dmc_analogs": [
+    {
+     "dmc": "3820",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3021",
+   "name_en": "≈ DMC 945",
+   "name_ru": "Кремовый, св.",
+   "hex": "#F2E0CE",
+   "dmc_analogs": [
+    {
+     "dmc": "738",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "739",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "945",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3022",
+   "name_en": "Gamma 3022",
+   "name_ru": "Красного дерева",
+   "hex": "#AB6734",
+   "dmc_analogs": [
+    {
+     "dmc": "301",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3023",
+   "name_en": "≈ DMC 301",
+   "name_ru": "Красного дерева, т.",
+   "hex": "#934D29",
+   "dmc_analogs": [
+    {
+     "dmc": "301",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3024",
+   "name_en": "≈ DMC 3774",
+   "name_ru": "Персиковый, св.",
+   "hex": "#FAE9DF",
+   "dmc_analogs": [
+    {
+     "dmc": "3774",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3025",
+   "name_en": "Gamma 3025",
+   "name_ru": "Персиковый",
+   "hex": "#EFC1AA",
+   "dmc_analogs": [
+    {
+     "dmc": "758",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3026",
+   "name_en": "≈ DMC 3771",
+   "name_ru": "Персиковый, т.",
+   "hex": "#DFB090",
+   "dmc_analogs": [
+    {
+     "dmc": "3771",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3027",
+   "name_en": "Gamma 3027",
+   "name_ru": "Терракотовый",
+   "hex": "#B97161",
+   "dmc_analogs": [
+    {
+     "dmc": "356",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3028",
+   "name_en": "Gamma 3028",
+   "name_ru": "Розового дерева, св.",
+   "hex": "#B68472",
+   "dmc_analogs": [
+    {
+     "dmc": "3859",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3029",
+   "name_en": "Gamma 3029",
+   "name_ru": "Розового дерева",
+   "hex": "#8D5745",
+   "dmc_analogs": [
+    {
+     "dmc": "3858",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3030",
+   "name_en": "Gamma 3030",
+   "name_ru": "Пустынного песка, св.",
+   "hex": "#E7CEB9",
+   "dmc_analogs": []
+  },
+  {
+   "code": "3031",
+   "name_en": "Gamma 3031",
+   "name_ru": "Терракотовый, св.",
+   "hex": "#C49A87",
+   "dmc_analogs": [
+    {
+     "dmc": "407",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "3859",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3032",
+   "name_en": "≈ DMC 3860",
+   "name_ru": "Какао",
+   "hex": "#947974",
+   "dmc_analogs": [
+    {
+     "dmc": "3860",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3033",
+   "name_en": "≈ DMC 543",
+   "name_ru": "Бежево-коричневый, оч.св.",
+   "hex": "#F0E3D4",
+   "dmc_analogs": [
+    {
+     "dmc": "543",
+     "match": "similar",
+     "in_palette": true
+    },
+    {
+     "dmc": "3893",
+     "match": "close",
+     "in_palette": false
+    }
+   ]
+  },
+  {
+   "code": "3034",
+   "name_en": "Gamma 3034",
+   "name_ru": "Бежево-коричневый",
+   "hex": "#C9AF93",
+   "dmc_analogs": [
+    {
+     "dmc": "841",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3035",
+   "name_en": "≈ DMC 3863",
+   "name_ru": "Бежево-коричневый, т.",
+   "hex": "#A4866C",
+   "dmc_analogs": [
+    {
+     "dmc": "3863",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3036",
+   "name_en": "≈ DMC 822",
+   "name_ru": "Кремовый",
+   "hex": "#E1E1D9",
+   "dmc_analogs": [
+    {
+     "dmc": "822",
+     "match": "similar",
+     "in_palette": true
+    },
+    {
+     "dmc": "3033",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3037",
+   "name_en": "≈ DMC 640",
+   "name_ru": "Бежево-серый, оч.т.",
+   "hex": "#938962",
+   "dmc_analogs": [
+    {
+     "dmc": "640",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3038",
+   "name_en": "≈ DMC 644",
+   "name_ru": "Коричнево-серый, оч.св.",
+   "hex": "#DCDCD7",
+   "dmc_analogs": [
+    {
+     "dmc": "644",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3039",
+   "name_en": "≈ DMC 3023",
+   "name_ru": "Коричнево-серый, св.",
+   "hex": "#B2AE95",
+   "dmc_analogs": [
+    {
+     "dmc": "3023",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3040",
+   "name_en": "Gamma 3040",
+   "name_ru": "Коричнево-серый",
+   "hex": "#938E6E",
+   "dmc_analogs": [
+    {
+     "dmc": "640",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "642",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3041",
+   "name_en": "Gamma 3041",
+   "name_ru": "Мокко, св.",
+   "hex": "#C7BAA2",
+   "dmc_analogs": [
+    {
+     "dmc": "842",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3042",
+   "name_en": "≈ DMC ECRU",
+   "name_ru": "Мокко, оч.св.",
+   "hex": "#F6F2EB",
+   "dmc_analogs": [
+    {
+     "dmc": "ECRU",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3043",
+   "name_en": "≈ DMC 3072",
+   "name_ru": "Коричнево-серый, оч.св.",
+   "hex": "#E3E6DC",
+   "dmc_analogs": [
+    {
+     "dmc": "3072",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3044",
+   "name_en": "≈ DMC 648",
+   "name_ru": "Коричнево-серый, св.",
+   "hex": "#CECCC5",
+   "dmc_analogs": [
+    {
+     "dmc": "648",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3045",
+   "name_en": "≈ DMC 3024",
+   "name_ru": "Оловянный оч.св.",
+   "hex": "#CCD2D5",
+   "dmc_analogs": [
+    {
+     "dmc": "928",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "3024",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3046",
+   "name_en": "≈ DMC 169",
+   "name_ru": "Оловянный",
+   "hex": "#959BA0",
+   "dmc_analogs": [
+    {
+     "dmc": "169",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3047",
+   "name_en": "Gamma 3047",
+   "name_ru": "Сине-фиолетовый, оч.св.",
+   "hex": "#A2ACCD",
+   "dmc_analogs": [
+    {
+     "dmc": "157",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3048",
+   "name_en": "≈ DMC 156",
+   "name_ru": "Сине-фиолетовый",
+   "hex": "#8692BB",
+   "dmc_analogs": [
+    {
+     "dmc": "156",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3049",
+   "name_en": "≈ DMC 3752",
+   "name_ru": "Серо-синий, св.",
+   "hex": "#B8BFD2",
+   "dmc_analogs": [
+    {
+     "dmc": "3752",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3050",
+   "name_en": "≈ DMC 160",
+   "name_ru": "Серо-синий",
+   "hex": "#8C98B4",
+   "dmc_analogs": [
+    {
+     "dmc": "160",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3051",
+   "name_en": "≈ DMC 775",
+   "name_ru": "Нежно голубой, св.",
+   "hex": "#C6D3E1",
+   "dmc_analogs": [
+    {
+     "dmc": "775",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3052",
+   "name_en": "≈ DMC 334",
+   "name_ru": "Синий, св.",
+   "hex": "#647E9D",
+   "dmc_analogs": [
+    {
+     "dmc": "322",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "334",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3053",
+   "name_en": "≈ DMC 928",
+   "name_ru": "Голубой, св.",
+   "hex": "#CAE2EB",
+   "dmc_analogs": [
+    {
+     "dmc": "928",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3054",
+   "name_en": "≈ DMC 519",
+   "name_ru": "Небесно-голубой",
+   "hex": "#A8C6D8",
+   "dmc_analogs": [
+    {
+     "dmc": "519",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3055",
+   "name_en": "≈ DMC 518",
+   "name_ru": "Джинсовый, св.",
+   "hex": "#6B9CB9",
+   "dmc_analogs": [
+    {
+     "dmc": "518",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3056",
+   "name_en": "≈ DMC 598",
+   "name_ru": "Бирюзовый",
+   "hex": "#7FB5C0",
+   "dmc_analogs": [
+    {
+     "dmc": "598",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3057",
+   "name_en": "≈ DMC 597",
+   "name_ru": "Бирюзовый, т.",
+   "hex": "#44929D",
+   "dmc_analogs": [
+    {
+     "dmc": "597",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3058",
+   "name_en": "≈ DMC 3849",
+   "name_ru": "Бирюзовый св.",
+   "hex": "#6EB2A7",
+   "dmc_analogs": [
+    {
+     "dmc": "3849",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3059",
+   "name_en": "≈ DMC 3848",
+   "name_ru": "Морская волна, св.",
+   "hex": "#42917F",
+   "dmc_analogs": [
+    {
+     "dmc": "3848",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3060",
+   "name_en": "≈ DMC 992",
+   "name_ru": "Аквамарин, св.",
+   "hex": "#6CBFA8",
+   "dmc_analogs": [
+    {
+     "dmc": "992",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3061",
+   "name_en": "≈ DMC 3817",
+   "name_ru": "Серо-зеленый, св.",
+   "hex": "#A6C5B4",
+   "dmc_analogs": [
+    {
+     "dmc": "3817",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3062",
+   "name_en": "Gamma 3062",
+   "name_ru": "Серо-зеленый",
+   "hex": "#699D85",
+   "dmc_analogs": [
+    {
+     "dmc": "3816",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3063",
+   "name_en": "Gamma 3063",
+   "name_ru": "Серо-зеленый, т.",
+   "hex": "#59896F",
+   "dmc_analogs": [
+    {
+     "dmc": "163",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3064",
+   "name_en": "≈ DMC 3053",
+   "name_ru": "Серо-зеленый",
+   "hex": "#899770",
+   "dmc_analogs": [
+    {
+     "dmc": "3053",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3065",
+   "name_en": "≈ DMC 522",
+   "name_ru": "Серо-зеленый",
+   "hex": "#93A181",
+   "dmc_analogs": [
+    {
+     "dmc": "522",
+     "match": "similar",
+     "in_palette": true
+    },
+    {
+     "dmc": "3022",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3066",
+   "name_en": "Gamma 3066",
+   "name_ru": "Хаки, св.",
+   "hex": "#999C6C",
+   "dmc_analogs": [
+    {
+     "dmc": "372",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "3013",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3067",
+   "name_en": "≈ DMC 3364",
+   "name_ru": "Хаки",
+   "hex": "#9B9648",
+   "dmc_analogs": [
+    {
+     "dmc": "3012",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "3364",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3068",
+   "name_en": "≈ DMC 370",
+   "name_ru": "Горчичный, св.",
+   "hex": "#BBAA55",
+   "dmc_analogs": [
+    {
+     "dmc": "370",
+     "match": "similar",
+     "in_palette": true
+    },
+    {
+     "dmc": "371",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3069",
+   "name_en": "Gamma 3069",
+   "name_ru": "Оливково-золотой, оч.св.",
+   "hex": "#CAB751",
+   "dmc_analogs": [
+    {
+     "dmc": "834",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3070",
+   "name_en": "≈ DMC 3799",
+   "name_ru": "Оловянно-серый, оч.т.",
+   "hex": "#2F3B36",
+   "dmc_analogs": [
+    {
+     "dmc": "3799",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3071",
+   "name_en": "≈ DMC 3712",
+   "name_ru": "Лососевый",
+   "hex": "#DB7D73",
+   "dmc_analogs": [
+    {
+     "dmc": "3712",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3072",
+   "name_en": "≈ DMC 3328",
+   "name_ru": "Лососевый, т.",
+   "hex": "#C36154",
+   "dmc_analogs": [
+    {
+     "dmc": "3328",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3073",
+   "name_en": "≈ DMC 352",
+   "name_ru": "Кораллово-красный, св.",
+   "hex": "#F69D80",
+   "dmc_analogs": [
+    {
+     "dmc": "352",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3074",
+   "name_en": "≈ DMC 3326",
+   "name_ru": "Розовый",
+   "hex": "#FCBBC1",
+   "dmc_analogs": [
+    {
+     "dmc": "3326",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3075",
+   "name_en": "≈ DMC 760",
+   "name_ru": "Розовый, яркий",
+   "hex": "#FF988E",
+   "dmc_analogs": [
+    {
+     "dmc": "760",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3076",
+   "name_en": "≈ DMC 891",
+   "name_ru": "Красный, яркий, св.",
+   "hex": "#F65D5B",
+   "dmc_analogs": [
+    {
+     "dmc": "891",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3077",
+   "name_en": "Gamma 3077",
+   "name_ru": "Гвоздичный, оч.св.",
+   "hex": "#F999A5",
+   "dmc_analogs": [
+    {
+     "dmc": "894",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3078",
+   "name_en": "Gamma 3078",
+   "name_ru": "Гвоздичный",
+   "hex": "#F85B64",
+   "dmc_analogs": [
+    {
+     "dmc": "3712",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3079",
+   "name_en": "≈ DMC 604",
+   "name_ru": "Герань, оч.св.",
+   "hex": "#F9AFB7",
+   "dmc_analogs": [
+    {
+     "dmc": "604",
+     "match": "similar",
+     "in_palette": true
+    },
+    {
+     "dmc": "957",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3080",
+   "name_en": "≈ DMC 956",
+   "name_ru": "Герань",
+   "hex": "#FF7A90",
+   "dmc_analogs": [
+    {
+     "dmc": "956",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3081",
+   "name_en": "≈ DMC 3716",
+   "name_ru": "Пыльной розы, оч.св.",
+   "hex": "#FCB1BA",
+   "dmc_analogs": [
+    {
+     "dmc": "3716",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3082",
+   "name_en": "≈ DMC 3354",
+   "name_ru": "Пыльной розы",
+   "hex": "#F08D9F",
+   "dmc_analogs": [
+    {
+     "dmc": "3354",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3083",
+   "name_en": "≈ DMC 961",
+   "name_ru": "Пыльной розы, т.",
+   "hex": "#DF6877",
+   "dmc_analogs": [
+    {
+     "dmc": "961",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3084",
+   "name_en": "Gamma 3084",
+   "name_ru": "Малиновый, св.",
+   "hex": "#E8868C",
+   "dmc_analogs": [
+    {
+     "dmc": "3354",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "3733",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3085",
+   "name_en": "≈ DMC 3832",
+   "name_ru": "Малиновый",
+   "hex": "#D55D63",
+   "dmc_analogs": [
+    {
+     "dmc": "3832",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3086",
+   "name_en": "≈ DMC 309",
+   "name_ru": "Малиновый, т.",
+   "hex": "#B33034",
+   "dmc_analogs": [
+    {
+     "dmc": "309",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3087",
+   "name_en": "≈ DMC 761",
+   "name_ru": "Розовый, св.",
+   "hex": "#EEAEB0",
+   "dmc_analogs": [
+    {
+     "dmc": "761",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3088",
+   "name_en": "≈ DMC 899",
+   "name_ru": "Розовый",
+   "hex": "#EE8593",
+   "dmc_analogs": [
+    {
+     "dmc": "899",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3089",
+   "name_en": "≈ DMC 335",
+   "name_ru": "Розовый, т.",
+   "hex": "#E56D7F",
+   "dmc_analogs": [
+    {
+     "dmc": "335",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3090",
+   "name_en": "≈ DMC 309",
+   "name_ru": "Малиновый, оч.т.",
+   "hex": "#B73745",
+   "dmc_analogs": [
+    {
+     "dmc": "309",
+     "match": "close",
+     "in_palette": true
+    },
+    {
+     "dmc": "3831",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3091",
+   "name_en": "≈ DMC 3354",
+   "name_ru": "Пыльной розы, св.",
+   "hex": "#E5ABAF",
+   "dmc_analogs": [
+    {
+     "dmc": "3354",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3092",
+   "name_en": "≈ DMC 3731",
+   "name_ru": "Пыльной розы, т.",
+   "hex": "#C65A6B",
+   "dmc_analogs": [
+    {
+     "dmc": "3731",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3093",
+   "name_en": "≈ DMC 3689",
+   "name_ru": "Розовато-лиловый, св.",
+   "hex": "#E8B9C5",
+   "dmc_analogs": [
+    {
+     "dmc": "3689",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3094",
+   "name_en": "≈ DMC 3803",
+   "name_ru": "Розовато-лиловый, т.",
+   "hex": "#863248",
+   "dmc_analogs": [
+    {
+     "dmc": "3803",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3095",
+   "name_en": "Gamma 3095",
+   "name_ru": "Розово-бежевый, св.",
+   "hex": "#E5BBB5",
+   "dmc_analogs": [
+    {
+     "dmc": "152",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3096",
+   "name_en": "≈ DMC 3721",
+   "name_ru": "Розово-бежевый, т.",
+   "hex": "#AA5048",
+   "dmc_analogs": [
+    {
+     "dmc": "3721",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3097",
+   "name_en": "≈ DMC 221",
+   "name_ru": "Розово-бежевый, оч.т.",
+   "hex": "#85312E",
+   "dmc_analogs": [
+    {
+     "dmc": "221",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3098",
+   "name_en": "≈ DMC 316",
+   "name_ru": "Античный розовато-лиловый",
+   "hex": "#C68C9F",
+   "dmc_analogs": [
+    {
+     "dmc": "316",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3099",
+   "name_en": "Gamma 3099",
+   "name_ru": "Античный розовато-лиловый, т.",
+   "hex": "#824646",
+   "dmc_analogs": [
+    {
+     "dmc": "315",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3100",
+   "name_en": "≈ DMC 3802",
+   "name_ru": "Античный розовато-лиловый, оч.т.",
+   "hex": "#6F2E35",
+   "dmc_analogs": [
+    {
+     "dmc": "3802",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3101",
+   "name_en": "≈ DMC 3740",
+   "name_ru": "Антично-фиолетовый, т.",
+   "hex": "#72535A",
+   "dmc_analogs": [
+    {
+     "dmc": "3740",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3102",
+   "name_en": "≈ DMC 3834",
+   "name_ru": "Красного винограда, т.",
+   "hex": "#642441",
+   "dmc_analogs": [
+    {
+     "dmc": "3834",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3103",
+   "name_en": "≈ DMC 3804",
+   "name_ru": "Розового цикламена, т.",
+   "hex": "#C33C62",
+   "dmc_analogs": [
+    {
+     "dmc": "3804",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3104",
+   "name_en": "≈ DMC 601",
+   "name_ru": "Клюквенный, т.",
+   "hex": "#D34067",
+   "dmc_analogs": [
+    {
+     "dmc": "601",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3105",
+   "name_en": "≈ DMC 601",
+   "name_ru": "Клюквенный, оч.т.",
+   "hex": "#BF1C48",
+   "dmc_analogs": [
+    {
+     "dmc": "601",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3106",
+   "name_en": "≈ DMC 915",
+   "name_ru": "Сливовый, т.",
+   "hex": "#800137",
+   "dmc_analogs": [
+    {
+     "dmc": "915",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3107",
+   "name_en": "Gamma 3107",
+   "name_ru": "Лаванда, т.",
+   "hex": "#B698C6",
+   "dmc_analogs": [
+    {
+     "dmc": "209",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "554",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3108",
+   "name_en": "≈ DMC 327",
+   "name_ru": "Фиолетовый, оч.т.",
+   "hex": "#723657",
+   "dmc_analogs": [
+    {
+     "dmc": "327",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3109",
+   "name_en": "≈ DMC 3747",
+   "name_ru": "Сине-фиолетовый, оч.св.",
+   "hex": "#BCC0D8",
+   "dmc_analogs": [
+    {
+     "dmc": "159",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "3747",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3110",
+   "name_en": "≈ DMC 3746",
+   "name_ru": "Сине-фиолетовый, т.",
+   "hex": "#8572A4",
+   "dmc_analogs": [
+    {
+     "dmc": "3746",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3111",
+   "name_en": "≈ DMC 793",
+   "name_ru": "Васильковый",
+   "hex": "#686D8D",
+   "dmc_analogs": [
+    {
+     "dmc": "793",
+     "match": "similar",
+     "in_palette": true
+    },
+    {
+     "dmc": "3807",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3112",
+   "name_en": "≈ DMC 3807",
+   "name_ru": "Лавандово-синий, т.",
+   "hex": "#62669A",
+   "dmc_analogs": [
+    {
+     "dmc": "3807",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3113",
+   "name_en": "≈ DMC 799",
+   "name_ru": "Фарфоровый",
+   "hex": "#789BC0",
+   "dmc_analogs": [
+    {
+     "dmc": "799",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3114",
+   "name_en": "≈ DMC 820",
+   "name_ru": "Чисто синий, оч.т.",
+   "hex": "#190F60",
+   "dmc_analogs": [
+    {
+     "dmc": "820",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3115",
+   "name_en": "Gamma 3115",
+   "name_ru": "Синий, оч.св.",
+   "hex": "#B4D3E3",
+   "dmc_analogs": [
+    {
+     "dmc": "800",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "827",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3116",
+   "name_en": "≈ DMC 813",
+   "name_ru": "Синий, св.",
+   "hex": "#91B4CE",
+   "dmc_analogs": [
+    {
+     "dmc": "813",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3117",
+   "name_en": "≈ DMC 334",
+   "name_ru": "Нежно-голубой",
+   "hex": "#9FBBD5",
+   "dmc_analogs": [
+    {
+     "dmc": "334",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3118",
+   "name_en": "≈ DMC 312",
+   "name_ru": "Темно-синий",
+   "hex": "#2D426B",
+   "dmc_analogs": [
+    {
+     "dmc": "312",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3119",
+   "name_en": "≈ DMC 311",
+   "name_ru": "Темно-синий, ср.",
+   "hex": "#194465",
+   "dmc_analogs": [
+    {
+     "dmc": "311",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3120",
+   "name_en": "≈ DMC 823",
+   "name_ru": "Темно-синий, оч.т.",
+   "hex": "#02101C",
+   "dmc_analogs": [
+    {
+     "dmc": "823",
+     "match": "similar",
+     "in_palette": true
+    },
+    {
+     "dmc": "939",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3121",
+   "name_en": "Gamma 3121",
+   "name_ru": "Электрик синий",
+   "hex": "#57BAF5",
+   "dmc_analogs": []
+  },
+  {
+   "code": "3122",
+   "name_en": "Gamma 3122",
+   "name_ru": "Волнующе синий",
+   "hex": "#0095D3",
+   "dmc_analogs": []
+  },
+  {
+   "code": "3123",
+   "name_en": "≈ DMC 3846",
+   "name_ru": "Ярко бирюзовый, св.",
+   "hex": "#63D3E1",
+   "dmc_analogs": [
+    {
+     "dmc": "3846",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3124",
+   "name_en": "≈ DMC 828",
+   "name_ru": "Небесно-голубой",
+   "hex": "#B8DAE9",
+   "dmc_analogs": [
+    {
+     "dmc": "828",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3125",
+   "name_en": "≈ DMC 3760",
+   "name_ru": "Пыльно-синий",
+   "hex": "#4F819D",
+   "dmc_analogs": [
+    {
+     "dmc": "3760",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3126",
+   "name_en": "≈ DMC 3842",
+   "name_ru": "Пыльно-синий, т.",
+   "hex": "#12557E",
+   "dmc_analogs": [
+    {
+     "dmc": "3842",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3127",
+   "name_en": "≈ DMC 807",
+   "name_ru": "Переливчатый синий",
+   "hex": "#70A8B3",
+   "dmc_analogs": [
+    {
+     "dmc": "807",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3128",
+   "name_en": "≈ DMC 3760",
+   "name_ru": "Переливчатый синий, т.",
+   "hex": "#437490",
+   "dmc_analogs": [
+    {
+     "dmc": "3760",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3129",
+   "name_en": "Gamma 3129",
+   "name_ru": "Переливчатый синий, оч.т.",
+   "hex": "#296E87",
+   "dmc_analogs": [
+    {
+     "dmc": "3765",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3130",
+   "name_en": "Gamma 3130",
+   "name_ru": "Бирюзово-голубой, св.",
+   "hex": "#B4D5D4",
+   "dmc_analogs": [
+    {
+     "dmc": "964",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3131",
+   "name_en": "≈ DMC 3847",
+   "name_ru": "Изумрудный",
+   "hex": "#00604E",
+   "dmc_analogs": [
+    {
+     "dmc": "3847",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3132",
+   "name_en": "Gamma 3132",
+   "name_ru": "Морской воды, св.",
+   "hex": "#9CD3CC",
+   "dmc_analogs": []
+  },
+  {
+   "code": "3133",
+   "name_en": "≈ DMC 3812",
+   "name_ru": "Морской воды, оч.т.",
+   "hex": "#008679",
+   "dmc_analogs": [
+    {
+     "dmc": "3812",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3134",
+   "name_en": "Gamma 3134",
+   "name_ru": "Ярко зеленый, св.",
+   "hex": "#56B69C",
+   "dmc_analogs": [
+    {
+     "dmc": "3851",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3135",
+   "name_en": "Gamma 3135",
+   "name_ru": "Аквамарин, св.",
+   "hex": "#009A7B",
+   "dmc_analogs": [
+    {
+     "dmc": "943",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3136",
+   "name_en": "≈ DMC 3850",
+   "name_ru": "Ярко зеленый, т.",
+   "hex": "#08926F",
+   "dmc_analogs": [
+    {
+     "dmc": "3850",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3137",
+   "name_en": "≈ DMC 993",
+   "name_ru": "Аквамарин, оч.св.",
+   "hex": "#8EC2B3",
+   "dmc_analogs": [
+    {
+     "dmc": "993",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3138",
+   "name_en": "≈ DMC 3814",
+   "name_ru": "Аквамарин",
+   "hex": "#3F8878",
+   "dmc_analogs": [
+    {
+     "dmc": "3814",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3139",
+   "name_en": "≈ DMC 991",
+   "name_ru": "Аквамарин, т.",
+   "hex": "#176A59",
+   "dmc_analogs": [
+    {
+     "dmc": "991",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3140",
+   "name_en": "Gamma 3140",
+   "name_ru": "Нефрит, св.",
+   "hex": "#A2CCAA",
+   "dmc_analogs": [
+    {
+     "dmc": "966",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3141",
+   "name_en": "Gamma 3141",
+   "name_ru": "Нефрит",
+   "hex": "#649A73",
+   "dmc_analogs": [
+    {
+     "dmc": "505",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "562",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3142",
+   "name_en": "Gamma 3142",
+   "name_ru": "Нефрит, оч.т.",
+   "hex": "#2F644B",
+   "dmc_analogs": [
+    {
+     "dmc": "561",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3143",
+   "name_en": "≈ DMC 3815",
+   "name_ru": "Серовато-зеленый, т.",
+   "hex": "#4C7C60",
+   "dmc_analogs": [
+    {
+     "dmc": "3815",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3144",
+   "name_en": "≈ DMC 3817",
+   "name_ru": "Сине-зеленый, св.",
+   "hex": "#B8CEBE",
+   "dmc_analogs": [
+    {
+     "dmc": "3817",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3145",
+   "name_en": "Gamma 3145",
+   "name_ru": "Сине-зеленый",
+   "hex": "#799A83",
+   "dmc_analogs": [
+    {
+     "dmc": "163",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "502",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3146",
+   "name_en": "Gamma 3146",
+   "name_ru": "Серо-зеленый",
+   "hex": "#789899",
+   "dmc_analogs": [
+    {
+     "dmc": "926",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3147",
+   "name_en": "≈ DMC 13",
+   "name_ru": "Мутно-зеленый, св.",
+   "hex": "#B4E8B3",
+   "dmc_analogs": [
+    {
+     "dmc": "13",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3148",
+   "name_en": "Gamma 3148",
+   "name_ru": "Мутно-зеленый",
+   "hex": "#7FBA83",
+   "dmc_analogs": [
+    {
+     "dmc": "913",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3149",
+   "name_en": "≈ DMC 3818",
+   "name_ru": "Изумрудный, оч.т.",
+   "hex": "#005D2E",
+   "dmc_analogs": [
+    {
+     "dmc": "3818",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3150",
+   "name_en": "≈ DMC 966",
+   "name_ru": "Нежно зеленый",
+   "hex": "#BBD7AE",
+   "dmc_analogs": [
+    {
+     "dmc": "966",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3151",
+   "name_en": "≈ DMC 320",
+   "name_ru": "Фисташково-зеленый",
+   "hex": "#6E8A69",
+   "dmc_analogs": [
+    {
+     "dmc": "320",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3152",
+   "name_en": "≈ DMC 895",
+   "name_ru": "Фисташково-зеленый, оч,т.",
+   "hex": "#043810",
+   "dmc_analogs": [
+    {
+     "dmc": "895",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3153",
+   "name_en": "≈ DMC 989",
+   "name_ru": "Зеленый лесной",
+   "hex": "#88AB5C",
+   "dmc_analogs": [
+    {
+     "dmc": "989",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3154",
+   "name_en": "≈ DMC 986",
+   "name_ru": "Зеленый лесной, оч.т.",
+   "hex": "#1F561F",
+   "dmc_analogs": [
+    {
+     "dmc": "986",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3155",
+   "name_en": "≈ DMC 3346",
+   "name_ru": "Защитный, грязновато-зеленый",
+   "hex": "#6A823D",
+   "dmc_analogs": [
+    {
+     "dmc": "3346",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3156",
+   "name_en": "Gamma 3156",
+   "name_ru": "Защитный, грязновато-зеленый, т.",
+   "hex": "#486131",
+   "dmc_analogs": [
+    {
+     "dmc": "3362",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3157",
+   "name_en": "≈ DMC 703",
+   "name_ru": "Бледно-зеленый",
+   "hex": "#8CBC5C",
+   "dmc_analogs": [
+    {
+     "dmc": "703",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3158",
+   "name_en": "≈ DMC 909",
+   "name_ru": "Рождественский зеленый",
+   "hex": "#015731",
+   "dmc_analogs": [
+    {
+     "dmc": "909",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3159",
+   "name_en": "≈ DMC 907",
+   "name_ru": "Зеленый попугаевый, св.",
+   "hex": "#A9C33E",
+   "dmc_analogs": [
+    {
+     "dmc": "907",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3160",
+   "name_en": "Gamma 3160",
+   "name_ru": "Зеленый попугаевый",
+   "hex": "#82AE44",
+   "dmc_analogs": [
+    {
+     "dmc": "906",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "907",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3161",
+   "name_en": "≈ DMC 470",
+   "name_ru": "Авокадо, св.",
+   "hex": "#98A859",
+   "dmc_analogs": [
+    {
+     "dmc": "470",
+     "match": "similar",
+     "in_palette": true
+    },
+    {
+     "dmc": "581",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3162",
+   "name_en": "≈ DMC 936",
+   "name_ru": "Авокадо, оч.т.",
+   "hex": "#5D5C2B",
+   "dmc_analogs": [
+    {
+     "dmc": "936",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3163",
+   "name_en": "≈ DMC 935",
+   "name_ru": "Черно-зеленного авокадо",
+   "hex": "#4B5035",
+   "dmc_analogs": [
+    {
+     "dmc": "935",
+     "match": "similar",
+     "in_palette": true
+    },
+    {
+     "dmc": "936",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3164",
+   "name_en": "≈ DMC 935",
+   "name_ru": "Черно-зеленного авокадо, т.",
+   "hex": "#343C1D",
+   "dmc_analogs": [
+    {
+     "dmc": "935",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3165",
+   "name_en": "≈ DMC 524",
+   "name_ru": "Серо-зеленый, оч.св.",
+   "hex": "#BEC0A8",
+   "dmc_analogs": [
+    {
+     "dmc": "524",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3166",
+   "name_en": "≈ DMC 523",
+   "name_ru": "Серо-зеленый, св.",
+   "hex": "#A5A888",
+   "dmc_analogs": [
+    {
+     "dmc": "523",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3167",
+   "name_en": "≈ DMC 520",
+   "name_ru": "Папоротниковый, оч.т.",
+   "hex": "#4F6035",
+   "dmc_analogs": [
+    {
+     "dmc": "520",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3168",
+   "name_en": "≈ DMC 3053",
+   "name_ru": "Папоротниковый",
+   "hex": "#85905C",
+   "dmc_analogs": [
+    {
+     "dmc": "3053",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3169",
+   "name_en": "≈ DMC 581",
+   "name_ru": "Мох",
+   "hex": "#9FA146",
+   "dmc_analogs": [
+    {
+     "dmc": "471",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "581",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3170",
+   "name_en": "≈ DMC 469",
+   "name_ru": "Мох, т.",
+   "hex": "#777830",
+   "dmc_analogs": [
+    {
+     "dmc": "469",
+     "match": "close",
+     "in_palette": true
+    },
+    {
+     "dmc": "580",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3171",
+   "name_en": "Gamma 3171",
+   "name_ru": "Оливково-зеленый",
+   "hex": "#91852A",
+   "dmc_analogs": [
+    {
+     "dmc": "733",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "732",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3172",
+   "name_en": "Gamma 3172",
+   "name_ru": "Оливково-зеленый, т.",
+   "hex": "#837D2F",
+   "dmc_analogs": [
+    {
+     "dmc": "733",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "732",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3173",
+   "name_en": "≈ DMC 732",
+   "name_ru": "Оливково-зеленый, оч.т.",
+   "hex": "#746D2B",
+   "dmc_analogs": [
+    {
+     "dmc": "732",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3174",
+   "name_en": "≈ DMC 3011",
+   "name_ru": "Хаки, т.",
+   "hex": "#635F2F",
+   "dmc_analogs": [
+    {
+     "dmc": "3011",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3175",
+   "name_en": "≈ DMC 371",
+   "name_ru": "Горчичный",
+   "hex": "#A08F4D",
+   "dmc_analogs": [
+    {
+     "dmc": "371",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3176",
+   "name_en": "≈ DMC 833",
+   "name_ru": "Оливково-золотой, св.",
+   "hex": "#BFA43A",
+   "dmc_analogs": [
+    {
+     "dmc": "833",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3177",
+   "name_en": "≈ DMC 829",
+   "name_ru": "Оливково-золотой, т.",
+   "hex": "#806C26",
+   "dmc_analogs": [
+    {
+     "dmc": "829",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3178",
+   "name_en": "≈ DMC 829",
+   "name_ru": "Оливково-золотой, оч.т.",
+   "hex": "#6F5422",
+   "dmc_analogs": [
+    {
+     "dmc": "829",
+     "match": "similar",
+     "in_palette": true
+    },
+    {
+     "dmc": "869",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3179",
+   "name_en": "≈ DMC 613",
+   "name_ru": "Тускло-коричневый, св.",
+   "hex": "#BCAE83",
+   "dmc_analogs": [
+    {
+     "dmc": "613",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3180",
+   "name_en": "≈ DMC 3032",
+   "name_ru": "Тускло-коричневый",
+   "hex": "#917D4A",
+   "dmc_analogs": [
+    {
+     "dmc": "3032",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3181",
+   "name_en": "Gamma 3181",
+   "name_ru": "Тускло-коричневый, оч.т.",
+   "hex": "#806638",
+   "dmc_analogs": [
+    {
+     "dmc": "610",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "3781",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3182",
+   "name_en": "≈ DMC 3828",
+   "name_ru": "Фундука",
+   "hex": "#AF8846",
+   "dmc_analogs": [
+    {
+     "dmc": "3828",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3183",
+   "name_en": "≈ DMC 167",
+   "name_ru": "Фундука, оч.т.",
+   "hex": "#775820",
+   "dmc_analogs": [
+    {
+     "dmc": "167",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3184",
+   "name_en": "Gamma 3184",
+   "name_ru": "Фундука, т.",
+   "hex": "#866226",
+   "dmc_analogs": [
+    {
+     "dmc": "167",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3185",
+   "name_en": "≈ DMC 782",
+   "name_ru": "Топаз, т.",
+   "hex": "#B38132",
+   "dmc_analogs": [
+    {
+     "dmc": "782",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3186",
+   "name_en": "≈ DMC 434",
+   "name_ru": "Топаз, оч.т.",
+   "hex": "#9B6324",
+   "dmc_analogs": [
+    {
+     "dmc": "434",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3187",
+   "name_en": "≈ DMC 746",
+   "name_ru": "Молочный",
+   "hex": "#F5F0DF",
+   "dmc_analogs": [
+    {
+     "dmc": "746",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3188",
+   "name_en": "≈ DMC 680",
+   "name_ru": "Старого золота, т.",
+   "hex": "#AF8334",
+   "dmc_analogs": [
+    {
+     "dmc": "680",
+     "match": "similar",
+     "in_palette": true
+    },
+    {
+     "dmc": "3829",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3189",
+   "name_en": "≈ DMC 680",
+   "name_ru": "Старого золота, оч.т.",
+   "hex": "#A47829",
+   "dmc_analogs": [
+    {
+     "dmc": "680",
+     "match": "close",
+     "in_palette": true
+    },
+    {
+     "dmc": "3829",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3190",
+   "name_en": "Gamma 3190",
+   "name_ru": "Соломенный",
+   "hex": "#E2B73A",
+   "dmc_analogs": [
+    {
+     "dmc": "676",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3191",
+   "name_en": "≈ DMC 3852",
+   "name_ru": "Соломенный, оч.т.",
+   "hex": "#CC972B",
+   "dmc_analogs": [
+    {
+     "dmc": "3852",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3192",
+   "name_en": "≈ DMC 307",
+   "name_ru": "Лимонный",
+   "hex": "#FCE740",
+   "dmc_analogs": [
+    {
+     "dmc": "307",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3193",
+   "name_en": "≈ DMC 726",
+   "name_ru": "Топаз, св.",
+   "hex": "#FFE35F",
+   "dmc_analogs": [
+    {
+     "dmc": "726",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3194",
+   "name_en": "Gamma 3194",
+   "name_ru": "Топаз",
+   "hex": "#FAD558",
+   "dmc_analogs": [
+    {
+     "dmc": "725",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "728",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3195",
+   "name_en": "Gamma 3195",
+   "name_ru": "Мандариновый",
+   "hex": "#FF9500",
+   "dmc_analogs": [
+    {
+     "dmc": "741",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3196",
+   "name_en": "≈ DMC 740",
+   "name_ru": "Мандариновый, яркий",
+   "hex": "#FF7600",
+   "dmc_analogs": [
+    {
+     "dmc": "740",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3197",
+   "name_en": "Gamma 3197",
+   "name_ru": "Канареечный глубокий",
+   "hex": "#FFB401",
+   "dmc_analogs": [
+    {
+     "dmc": "972",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3198",
+   "name_en": "≈ DMC 740",
+   "name_ru": "Тыквенный",
+   "hex": "#FC7E0C",
+   "dmc_analogs": [
+    {
+     "dmc": "740",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3199",
+   "name_en": "≈ DMC 970",
+   "name_ru": "Тыквенный, яркий",
+   "hex": "#FF781E",
+   "dmc_analogs": [
+    {
+     "dmc": "970",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3200",
+   "name_en": "≈ DMC 947",
+   "name_ru": "Оранжево-жженный",
+   "hex": "#F26922",
+   "dmc_analogs": [
+    {
+     "dmc": "947",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3201",
+   "name_en": "≈ DMC 900",
+   "name_ru": "Оранжево-жженный, т.",
+   "hex": "#D45D28",
+   "dmc_analogs": [
+    {
+     "dmc": "900",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3202",
+   "name_en": "≈ DMC 3341",
+   "name_ru": "Красновато-рыжеватый",
+   "hex": "#F38351",
+   "dmc_analogs": [
+    {
+     "dmc": "3341",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3203",
+   "name_en": "≈ DMC 3825",
+   "name_ru": "Красновато-рыжеватый, оч.св.",
+   "hex": "#FDC391",
+   "dmc_analogs": [
+    {
+     "dmc": "3825",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3204",
+   "name_en": "≈ DMC 722",
+   "name_ru": "Красновато-рыжеватый, св.",
+   "hex": "#FAA463",
+   "dmc_analogs": [
+    {
+     "dmc": "722",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3205",
+   "name_en": "≈ DMC 921",
+   "name_ru": "Медный",
+   "hex": "#C36B29",
+   "dmc_analogs": [
+    {
+     "dmc": "921",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3206",
+   "name_en": "≈ DMC 919",
+   "name_ru": "Красной меди",
+   "hex": "#9B3B1B",
+   "dmc_analogs": [
+    {
+     "dmc": "919",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3207",
+   "name_en": "Gamma 3207",
+   "name_ru": "Красного дерева, оч.св.",
+   "hex": "#E8A76D",
+   "dmc_analogs": [
+    {
+     "dmc": "402",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "3827",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3208",
+   "name_en": "≈ DMC 3855",
+   "name_ru": "Золотой осенний, св.",
+   "hex": "#F7CA84",
+   "dmc_analogs": [
+    {
+     "dmc": "3855",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3209",
+   "name_en": "Gamma 3209",
+   "name_ru": "Золотой осенний",
+   "hex": "#F7B25C",
+   "dmc_analogs": [
+    {
+     "dmc": "3827",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "3854",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3210",
+   "name_en": "≈ DMC 977",
+   "name_ru": "Золотисто-коричневый, св.",
+   "hex": "#E59034",
+   "dmc_analogs": [
+    {
+     "dmc": "977",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3211",
+   "name_en": "≈ DMC 22",
+   "name_ru": "Терракотовый, т.",
+   "hex": "#9A3B2D",
+   "dmc_analogs": [
+    {
+     "dmc": "22",
+     "match": "close",
+     "in_palette": true
+    },
+    {
+     "dmc": "355",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3212",
+   "name_en": "Gamma 3212",
+   "name_ru": "Терракотовый, оч.т.",
+   "hex": "#892B21",
+   "dmc_analogs": [
+    {
+     "dmc": "347",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3213",
+   "name_en": "≈ DMC 3779",
+   "name_ru": "Терракотовый, оч.св.",
+   "hex": "#F2C6B8",
+   "dmc_analogs": [
+    {
+     "dmc": "3779",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3214",
+   "name_en": "≈ DMC 842",
+   "name_ru": "Кремовый",
+   "hex": "#F6E1D0",
+   "dmc_analogs": [
+    {
+     "dmc": "842",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3215",
+   "name_en": "≈ DMC 3772",
+   "name_ru": "Терракотовый, св.",
+   "hex": "#B8846C",
+   "dmc_analogs": [
+    {
+     "dmc": "3772",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3216",
+   "name_en": "≈ DMC 632",
+   "name_ru": "Терракотовый",
+   "hex": "#8C593E",
+   "dmc_analogs": [
+    {
+     "dmc": "632",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3217",
+   "name_en": "≈ DMC 3861",
+   "name_ru": "Какао, св.",
+   "hex": "#9E887F",
+   "dmc_analogs": [
+    {
+     "dmc": "3861",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3218",
+   "name_en": "≈ DMC 436",
+   "name_ru": "Желто-коричневый",
+   "hex": "#C09557",
+   "dmc_analogs": [
+    {
+     "dmc": "436",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3219",
+   "name_en": "≈ DMC 3371",
+   "name_ru": "Черно-коричневый",
+   "hex": "#2D1705",
+   "dmc_analogs": [
+    {
+     "dmc": "3371",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3220",
+   "name_en": "Gamma 3220",
+   "name_ru": "Бежево-коричневый, оч.св.",
+   "hex": "#CDB9A4",
+   "dmc_analogs": [
+    {
+     "dmc": "842",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3221",
+   "name_en": "≈ DMC 840",
+   "name_ru": "Бежево-коричневый",
+   "hex": "#977E65",
+   "dmc_analogs": [
+    {
+     "dmc": "840",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3222",
+   "name_en": "≈ DMC 839",
+   "name_ru": "Бежево-коричневый, т.",
+   "hex": "#684E37",
+   "dmc_analogs": [
+    {
+     "dmc": "839",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3223",
+   "name_en": "Gamma 3223",
+   "name_ru": "Мокко, т.",
+   "hex": "#5C4C2D",
+   "dmc_analogs": [
+    {
+     "dmc": "3781",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3224",
+   "name_en": "≈ DMC 3031",
+   "name_ru": "Мокко, оч.т.",
+   "hex": "#442E10",
+   "dmc_analogs": [
+    {
+     "dmc": "3031",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3225",
+   "name_en": "≈ DMC 822",
+   "name_ru": "Бежево-серый, св.",
+   "hex": "#E2DFD3",
+   "dmc_analogs": [
+    {
+     "dmc": "822",
+     "match": "similar",
+     "in_palette": true
+    },
+    {
+     "dmc": "ECRU",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3226",
+   "name_en": "≈ DMC 642",
+   "name_ru": "Мокко",
+   "hex": "#ADA183",
+   "dmc_analogs": [
+    {
+     "dmc": "642",
+     "match": "close",
+     "in_palette": true
+    },
+    {
+     "dmc": "3032",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3227",
+   "name_en": "Gamma 3227",
+   "name_ru": "Коричнево-серый, т.",
+   "hex": "#605B45",
+   "dmc_analogs": [
+    {
+     "dmc": "3787",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3228",
+   "name_en": "≈ DMC 3021",
+   "name_ru": "Коричнево-серый, оч.т.",
+   "hex": "#3B2E08",
+   "dmc_analogs": [
+    {
+     "dmc": "3021",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3229",
+   "name_en": "≈ DMC 645",
+   "name_ru": "Боброво-серый, оч.св.",
+   "hex": "#646253",
+   "dmc_analogs": [
+    {
+     "dmc": "645",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3230",
+   "name_en": "≈ DMC 535",
+   "name_ru": "Пепельный, оч.св.",
+   "hex": "#504F50",
+   "dmc_analogs": [
+    {
+     "dmc": "535",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3231",
+   "name_en": "Gamma 3231",
+   "name_ru": "Жемчужно-серый, оч.св.",
+   "hex": "#E9E9EB",
+   "dmc_analogs": [
+    {
+     "dmc": "762",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "3756",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3232",
+   "name_en": "≈ DMC 317",
+   "name_ru": "Оловянно-серый",
+   "hex": "#545659",
+   "dmc_analogs": [
+    {
+     "dmc": "317",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3233",
+   "name_en": "Gamma 3233",
+   "name_ru": "Оловянно-серый, т.",
+   "hex": "#323A39",
+   "dmc_analogs": [
+    {
+     "dmc": "413",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3235",
+   "name_en": "≈ DMC 150",
+   "name_ru": "Пыльная роза, оч.т.",
+   "hex": "#93203A",
+   "dmc_analogs": [
+    {
+     "dmc": "150",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3236",
+   "name_en": "≈ DMC 818",
+   "name_ru": "Пыльная роза, оч.св.",
+   "hex": "#ECB9BC",
+   "dmc_analogs": [
+    {
+     "dmc": "818",
+     "match": "close",
+     "in_palette": true
+    },
+    {
+     "dmc": "963",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3237",
+   "name_en": "≈ DMC 154",
+   "name_ru": "Красного винограда оч.т.",
+   "hex": "#4C1A31",
+   "dmc_analogs": [
+    {
+     "dmc": "154",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3238",
+   "name_en": "≈ DMC 155",
+   "name_ru": "Сине-фиолетовый",
+   "hex": "#AB9AC6",
+   "dmc_analogs": [
+    {
+     "dmc": "155",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3239",
+   "name_en": "≈ DMC 157",
+   "name_ru": "Васильковый, оч.св.",
+   "hex": "#C8D2E6",
+   "dmc_analogs": [
+    {
+     "dmc": "157",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3240",
+   "name_en": "≈ DMC 158",
+   "name_ru": "Васильковый оч.т.",
+   "hex": "#453F75",
+   "dmc_analogs": [
+    {
+     "dmc": "158",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3241",
+   "name_en": "Gamma 3241",
+   "name_ru": "Серо-синий, оч.св.",
+   "hex": "#9AA4C2",
+   "dmc_analogs": [
+    {
+     "dmc": "3752",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3242",
+   "name_en": "≈ DMC 161",
+   "name_ru": "Серо-синий",
+   "hex": "#6A6983",
+   "dmc_analogs": [
+    {
+     "dmc": "161",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3243",
+   "name_en": "Gamma 3243",
+   "name_ru": "Голубой, оч.св.",
+   "hex": "#CFE5F0",
+   "dmc_analogs": [
+    {
+     "dmc": "168",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3244",
+   "name_en": "≈ DMC 165",
+   "name_ru": "Мох, оч.св.",
+   "hex": "#D7D477",
+   "dmc_analogs": [
+    {
+     "dmc": "165",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3245",
+   "name_en": "Gamma 3245",
+   "name_ru": "Мох, св.",
+   "hex": "#BEC132",
+   "dmc_analogs": [
+    {
+     "dmc": "3819",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3246",
+   "name_en": "≈ DMC 505",
+   "name_ru": "Нефрит",
+   "hex": "#4A805B",
+   "dmc_analogs": [
+    {
+     "dmc": "505",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3247",
+   "name_en": "≈ DMC 644",
+   "name_ru": "Бежево-серый, ср.",
+   "hex": "#D6D3C1",
+   "dmc_analogs": [
+    {
+     "dmc": "644",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3248",
+   "name_en": "≈ DMC 3821",
+   "name_ru": "Топаз",
+   "hex": "#E8B539",
+   "dmc_analogs": [
+    {
+     "dmc": "3821",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3249",
+   "name_en": "Gamma 3249",
+   "name_ru": "Какао, т.",
+   "hex": "#604545",
+   "dmc_analogs": [
+    {
+     "dmc": "08",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3250",
+   "name_en": "≈ DMC 3865",
+   "name_ru": "Снежно белый",
+   "hex": "#FAF9F5",
+   "dmc_analogs": [
+    {
+     "dmc": "3865",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3251",
+   "name_en": "≈ DMC 153",
+   "name_ru": "Фиолетовый, оч.св.",
+   "hex": "#DFC0DB",
+   "dmc_analogs": [
+    {
+     "dmc": "153",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3252",
+   "name_en": "Gamma 3252",
+   "name_ru": "Зеленый лесной, св.",
+   "hex": "#ABCF8A",
+   "dmc_analogs": []
+  },
+  {
+   "code": "3253",
+   "name_en": "Gamma 3253",
+   "name_ru": "Желтовато-бежевый, оч.т.",
+   "hex": "#9D763D",
+   "dmc_analogs": [
+    {
+     "dmc": "869",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3254",
+   "name_en": "≈ DMC 312",
+   "name_ru": "Серо-синий, оч.т.",
+   "hex": "#003961",
+   "dmc_analogs": [
+    {
+     "dmc": "312",
+     "match": "close",
+     "in_palette": true
+    },
+    {
+     "dmc": "803",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3255",
+   "name_en": "Gamma 3255",
+   "name_ru": "Серый, оч.оч.св.",
+   "hex": "#CED0D5",
+   "dmc_analogs": [
+    {
+     "dmc": "648",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3256",
+   "name_en": "Gamma 3256",
+   "name_ru": "Серый, оч.св.",
+   "hex": "#ADAFBB",
+   "dmc_analogs": [
+    {
+     "dmc": "415",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3257",
+   "name_en": "Gamma 3257",
+   "name_ru": "Серый, св.",
+   "hex": "#8F9096",
+   "dmc_analogs": []
+  },
+  {
+   "code": "3258",
+   "name_en": "Gamma 3258",
+   "name_ru": "Серый",
+   "hex": "#5A6067",
+   "dmc_analogs": [
+    {
+     "dmc": "317",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3259",
+   "name_en": "Gamma 3259",
+   "name_ru": "Серый, т.",
+   "hex": "#565D59",
+   "dmc_analogs": [
+    {
+     "dmc": "413",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "3260",
+   "name_en": "≈ DMC 535",
+   "name_ru": "Серый, оч.т.",
+   "hex": "#3E4440",
+   "dmc_analogs": [
+    {
+     "dmc": "535",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "4055",
+   "name_en": "≈ DMC 304",
+   "name_ru": "Рождественский красный",
+   "hex": "#AA102E",
+   "dmc_analogs": [
+    {
+     "dmc": "304",
+     "match": "similar",
+     "in_palette": true
+    },
+    {
+     "dmc": "309",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "4105",
+   "name_en": "≈ DMC 966",
+   "name_ru": "Нежно зеленый",
+   "hex": "#B8CEA6",
+   "dmc_analogs": [
+    {
+     "dmc": "966",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "4195",
+   "name_en": "Gamma 4195",
+   "name_ru": "Серый, оч.т.",
+   "hex": "#403A38",
+   "dmc_analogs": []
+  },
+  {
+   "code": "5130",
+   "name_en": "≈ DMC 10",
+   "name_ru": "Лимонный, оч.св.",
+   "hex": "#FFFAC2",
+   "dmc_analogs": [
+    {
+     "dmc": "10",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5135",
+   "name_en": "Gamma 5135",
+   "name_ru": "Синий, оч.т.",
+   "hex": "#124477",
+   "dmc_analogs": [
+    {
+     "dmc": "825",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "3842",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5140",
+   "name_en": "Gamma 5140",
+   "name_ru": "Лимонный, св.",
+   "hex": "#F9F287",
+   "dmc_analogs": [
+    {
+     "dmc": "445",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "3078",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5165",
+   "name_en": "Gamma 5165",
+   "name_ru": "Канареечный, яркий",
+   "hex": "#FBD215",
+   "dmc_analogs": []
+  },
+  {
+   "code": "5166",
+   "name_en": "Gamma 5166",
+   "name_ru": "Голубой",
+   "hex": "#7AB6D7",
+   "dmc_analogs": []
+  },
+  {
+   "code": "5167",
+   "name_en": "Gamma 5167",
+   "name_ru": "Голубой, т.",
+   "hex": "#61AFD4",
+   "dmc_analogs": [
+    {
+     "dmc": "996",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5168",
+   "name_en": "≈ DMC 995",
+   "name_ru": "Синий",
+   "hex": "#2F73B8",
+   "dmc_analogs": [
+    {
+     "dmc": "995",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5169",
+   "name_en": "Gamma 5169",
+   "name_ru": "Серо-голубой",
+   "hex": "#B0D1E0",
+   "dmc_analogs": [
+    {
+     "dmc": "519",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5170",
+   "name_en": "Gamma 5170",
+   "name_ru": "Сине-серый",
+   "hex": "#3B597A",
+   "dmc_analogs": [
+    {
+     "dmc": "322",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5171",
+   "name_en": "≈ DMC 312",
+   "name_ru": "Сине-серый, т.",
+   "hex": "#28466B",
+   "dmc_analogs": [
+    {
+     "dmc": "312",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5172",
+   "name_en": "Gamma 5172",
+   "name_ru": "Синий, т.",
+   "hex": "#192031",
+   "dmc_analogs": [
+    {
+     "dmc": "336",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5173",
+   "name_en": "≈ DMC 3756",
+   "name_ru": "Голубой, оч.св.",
+   "hex": "#E7F0EA",
+   "dmc_analogs": [
+    {
+     "dmc": "3756",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5174",
+   "name_en": "≈ DMC 807",
+   "name_ru": "Морская волна",
+   "hex": "#5A8D9E",
+   "dmc_analogs": [
+    {
+     "dmc": "807",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5175",
+   "name_en": "Gamma 5175",
+   "name_ru": "Морская волна, оч.т.",
+   "hex": "#173233",
+   "dmc_analogs": []
+  },
+  {
+   "code": "5176",
+   "name_en": "Gamma 5176",
+   "name_ru": "Желтый",
+   "hex": "#FAF3B2",
+   "dmc_analogs": [
+    {
+     "dmc": "745",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "3823",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5177",
+   "name_en": "≈ DMC 3820",
+   "name_ru": "Желтый, т.",
+   "hex": "#EED04C",
+   "dmc_analogs": [
+    {
+     "dmc": "3820",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5178",
+   "name_en": "Gamma 5178",
+   "name_ru": "Оранжевый, т.",
+   "hex": "#E5A322",
+   "dmc_analogs": []
+  },
+  {
+   "code": "5179",
+   "name_en": "≈ DMC 3865",
+   "name_ru": "Желтый, оч.оч.св.",
+   "hex": "#F6F4E3",
+   "dmc_analogs": [
+    {
+     "dmc": "3865",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5180",
+   "name_en": "≈ DMC 445",
+   "name_ru": "Лимонный",
+   "hex": "#FFF98E",
+   "dmc_analogs": [
+    {
+     "dmc": "445",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5181",
+   "name_en": "≈ DMC 444",
+   "name_ru": "Желтый, яркий",
+   "hex": "#FCE303",
+   "dmc_analogs": [
+    {
+     "dmc": "444",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5182",
+   "name_en": "≈ DMC 762",
+   "name_ru": "Серый, оч.св.",
+   "hex": "#DDDFDE",
+   "dmc_analogs": [
+    {
+     "dmc": "762",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5184",
+   "name_en": "Gamma 5184",
+   "name_ru": "Серый, оч.оч.т.",
+   "hex": "#2B2E24",
+   "dmc_analogs": []
+  },
+  {
+   "code": "5185",
+   "name_en": "Gamma 5185",
+   "name_ru": "Сине-серый, т.",
+   "hex": "#222C37",
+   "dmc_analogs": [
+    {
+     "dmc": "930",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5186",
+   "name_en": "Gamma 5186",
+   "name_ru": "Серый",
+   "hex": "#88A0A7",
+   "dmc_analogs": [
+    {
+     "dmc": "926",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5188",
+   "name_en": "Gamma 5188",
+   "name_ru": "Серый, т.",
+   "hex": "#6A7B84",
+   "dmc_analogs": [
+    {
+     "dmc": "926",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5191",
+   "name_en": "Gamma 5191",
+   "name_ru": "Серо-зеленый",
+   "hex": "#535A4E",
+   "dmc_analogs": [
+    {
+     "dmc": "3787",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5192",
+   "name_en": "Gamma 5192",
+   "name_ru": "Серо-зеленый, т.",
+   "hex": "#313C2E",
+   "dmc_analogs": [
+    {
+     "dmc": "934",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5193",
+   "name_en": "≈ DMC 3042",
+   "name_ru": "Бежево-сиреневый",
+   "hex": "#776672",
+   "dmc_analogs": [
+    {
+     "dmc": "3042",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5194",
+   "name_en": "Gamma 5194",
+   "name_ru": "Серо-сиреневый",
+   "hex": "#68637E",
+   "dmc_analogs": []
+  },
+  {
+   "code": "5195",
+   "name_en": "≈ DMC 500",
+   "name_ru": "Зеленый, оч.т.",
+   "hex": "#212F23",
+   "dmc_analogs": [
+    {
+     "dmc": "500",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5196",
+   "name_en": "≈ DMC 772",
+   "name_ru": "Салатовый, св.",
+   "hex": "#DBF2A7",
+   "dmc_analogs": [
+    {
+     "dmc": "772",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5197",
+   "name_en": "Gamma 5197",
+   "name_ru": "Бирюзовый",
+   "hex": "#33AC96",
+   "dmc_analogs": [
+    {
+     "dmc": "958",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5198",
+   "name_en": "≈ DMC 3812",
+   "name_ru": "Бирюзовый, т.",
+   "hex": "#00886C",
+   "dmc_analogs": [
+    {
+     "dmc": "3812",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5199",
+   "name_en": "≈ DMC 3857",
+   "name_ru": "Коричнево-красный, т.",
+   "hex": "#5E100D",
+   "dmc_analogs": [
+    {
+     "dmc": "3857",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5200",
+   "name_en": "≈ DMC 948",
+   "name_ru": "Бежевый, св.",
+   "hex": "#F2E0C9",
+   "dmc_analogs": [
+    {
+     "dmc": "948",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5201",
+   "name_en": "≈ DMC 754",
+   "name_ru": "Бежевый",
+   "hex": "#F4CCA8",
+   "dmc_analogs": [
+    {
+     "dmc": "754",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5202",
+   "name_en": "≈ DMC 3778",
+   "name_ru": "Коричневый, св.",
+   "hex": "#C99A76",
+   "dmc_analogs": [
+    {
+     "dmc": "3778",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5203",
+   "name_en": "Gamma 5203",
+   "name_ru": "Коричнево-красный",
+   "hex": "#88463A",
+   "dmc_analogs": []
+  },
+  {
+   "code": "5204",
+   "name_en": "Gamma 5204",
+   "name_ru": "Сиреневый, оч.т.",
+   "hex": "#2C253E",
+   "dmc_analogs": []
+  },
+  {
+   "code": "5205",
+   "name_en": "≈ DMC 154",
+   "name_ru": "Фиолетовый, оч.т.",
+   "hex": "#37212C",
+   "dmc_analogs": [
+    {
+     "dmc": "154",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5206",
+   "name_en": "≈ DMC 25",
+   "name_ru": "Сиреневый, св.",
+   "hex": "#F0E5F1",
+   "dmc_analogs": [
+    {
+     "dmc": "25",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5207",
+   "name_en": "≈ DMC 955",
+   "name_ru": "Мятный, св.",
+   "hex": "#C3ECC1",
+   "dmc_analogs": [
+    {
+     "dmc": "955",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5208",
+   "name_en": "≈ DMC 954",
+   "name_ru": "Мятный",
+   "hex": "#9CCA96",
+   "dmc_analogs": [
+    {
+     "dmc": "954",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5209",
+   "name_en": "≈ DMC 913",
+   "name_ru": "Зеленый, св.",
+   "hex": "#77BF7E",
+   "dmc_analogs": [
+    {
+     "dmc": "913",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5210",
+   "name_en": "≈ DMC 912",
+   "name_ru": "Зеленый",
+   "hex": "#5DAB7B",
+   "dmc_analogs": [
+    {
+     "dmc": "912",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5211",
+   "name_en": "≈ DMC 911",
+   "name_ru": "Зеленый",
+   "hex": "#3FA048",
+   "dmc_analogs": [
+    {
+     "dmc": "911",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5212",
+   "name_en": "≈ DMC 910",
+   "name_ru": "Зеленый, т.",
+   "hex": "#267030",
+   "dmc_analogs": [
+    {
+     "dmc": "910",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5213",
+   "name_en": "Gamma 5213",
+   "name_ru": "Бежевый, оч.св.",
+   "hex": "#F5F1DF",
+   "dmc_analogs": []
+  },
+  {
+   "code": "5214",
+   "name_en": "≈ DMC 948",
+   "name_ru": "Бежевый, св.",
+   "hex": "#F4E8D5",
+   "dmc_analogs": [
+    {
+     "dmc": "948",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5215",
+   "name_en": "≈ DMC 945",
+   "name_ru": "Бежевый",
+   "hex": "#E6D3B9",
+   "dmc_analogs": [
+    {
+     "dmc": "945",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5216",
+   "name_en": "Gamma 5216",
+   "name_ru": "Оранжево-красный",
+   "hex": "#C95516",
+   "dmc_analogs": [
+    {
+     "dmc": "721",
+     "match": "different",
+     "in_palette": true
+    },
+    {
+     "dmc": "946",
+     "match": "different",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5217",
+   "name_en": "≈ DMC 819",
+   "name_ru": "Розовый оч.св.",
+   "hex": "#F0DFDE",
+   "dmc_analogs": [
+    {
+     "dmc": "819",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5219",
+   "name_en": "≈ DMC 758",
+   "name_ru": "Бежево-розовый",
+   "hex": "#E3B786",
+   "dmc_analogs": [
+    {
+     "dmc": "758",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5220",
+   "name_en": "≈ DMC 317",
+   "name_ru": "Серый т.",
+   "hex": "#4F5A6A",
+   "dmc_analogs": [
+    {
+     "dmc": "317",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "5221",
+   "name_en": "≈ DMC 318",
+   "name_ru": "Серый",
+   "hex": "#B8C7D1",
+   "dmc_analogs": [
+    {
+     "dmc": "318",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "6035",
+   "name_en": "Gamma 6035",
+   "name_ru": "Бирюзовый, оч.св.",
+   "hex": "#CAE8DE",
+   "dmc_analogs": []
+  },
+  {
+   "code": "6075",
+   "name_en": "≈ DMC 3812",
+   "name_ru": "Морской воды, оч.т.",
+   "hex": "#028063",
+   "dmc_analogs": [
+    {
+     "dmc": "3812",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "6080",
+   "name_en": "≈ DMC 153",
+   "name_ru": "Сливовый, ультра св.",
+   "hex": "#EBC7DF",
+   "dmc_analogs": [
+    {
+     "dmc": "153",
+     "match": "close",
+     "in_palette": true
+    }
+   ]
+  },
+  {
+   "code": "6115",
+   "name_en": "≈ DMC 3348",
+   "name_ru": "Горчичный, оч.св.",
+   "hex": "#E3EE9F",
+   "dmc_analogs": [
+    {
+     "dmc": "3348",
+     "match": "similar",
+     "in_palette": true
+    }
+   ]
+  }
+ ]
+}
